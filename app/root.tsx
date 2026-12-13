@@ -7,6 +7,7 @@ import {
   ScrollRestoration,
 } from "react-router";
 
+import { Analytics } from "@vercel/analytics/react";
 import type { Route } from "./+types/root";
 import stylesheet from "./app.css?url";
 import Footer from "./components/Footer";
@@ -884,6 +885,7 @@ window.widgetTracker("send", "pageview");}
         <MobileCTA />
         <ScrollRestoration />
         <Scripts />
+        <Analytics />
       </body>
     </html>
   );
