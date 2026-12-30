@@ -448,13 +448,12 @@ export default function Buyers() {
               <p className="text-gray-600 mb-4">
                 Summerlin is one of Las Vegas's most desirable master-planned communities, offering
                 beautiful homes, nearby public schools, and abundant amenities. With golf courses,
-                parks, shopping centers, and a strong sense of community, Summerlin appeals to
-                families and professionals seeking a high quality of life.
+                parks, shopping centers, and trails, Summerlin offers a wide range of home types.
               </p>
               <p className="text-gray-600">
                 Average home prices range from $400,000 to over $1 million, with a mix of
-                single-family homes, townhomes, and luxury estates. The area features top-rated
-                schools, parks, and easy access to the Las Vegas Strip and downtown.
+                single-family homes, townhomes, and luxury estates. The area features nearby
+                schools (check zoning with CCSD), parks, and easy access to the Las Vegas Strip and downtown.
               </p>
             </div>
             <div className="bg-white rounded-lg shadow-lg p-6">
@@ -467,14 +466,14 @@ export default function Buyers() {
               </p>
               <p className="text-gray-600">
                 Home prices are generally more affordable than Summerlin, with options ranging from
-                $300,000 to $800,000. The area is known for its safety, community events, and strong
-                property values. Henderson is particularly popular with families and retirees.
+                $300,000 to $800,000. The area is known for its community events, parks, and strong
+                property values.
               </p>
             </div>
             <div className="bg-white rounded-lg shadow-lg p-6">
               <h3 className="text-xl font-semibold mb-3 text-gray-900">Green Valley</h3>
               <p className="text-gray-600 mb-4">
-                Green Valley is an established Henderson community known for older neighborhoods,
+                Green Valley is a Henderson community built mostly in the 1980s and 1990s, known for mature landscaping,
                 tree-lined streets, and convenient location. The area offers a mix of older,
                 well-maintained homes and newer developments, providing options for various budgets
                 and preferences.

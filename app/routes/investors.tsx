@@ -402,9 +402,8 @@ export default function Investors() {
                 <p className="text-gray-600 mb-4">
                   Las Vegas offers strong rental yields compared to many other major markets.
                   Average cap rates typically range from 7-9%, providing investors with solid cash
-                  flow potential. The rental market is supported by a large population of renters,
-                  including professionals, families, and retirees attracted to the area's
-                  lifestyle and affordability.
+                  flow potential. The rental market is supported by a large population of renters
+                  attracted to the area's lifestyle and affordability.
                 </p>
                 <p className="text-gray-600">
                   With average monthly rents around $1,800-$2,200 for single-family homes in

@@ -269,7 +269,7 @@ export default function SellMyHouseFastOrangeCounty() {
                   and Blizzard.
                 </li>
                 <li>
-                  • <strong>Nearby Public Schools:</strong> Top-rated public and private schools
+                  • <strong>Nearby Public Schools:</strong> Public and private schools
                   throughout the county.
                 </li>
                 <li>
@@ -608,7 +608,7 @@ export default function SellMyHouseFastOrangeCounty() {
               </h3>
               <p className="text-gray-600 mb-4">
                 Orange County's real estate market is one of California's most dynamic, with
-                property values influenced by factors like proximity to beaches, quality of schools,
+                property values influenced by factors like proximity to beaches,
                 employment opportunities, and overall desirability. Understanding these market
                 dynamics is crucial when selling your home, as property values can vary significantly
                 between different Orange County cities and neighborhoods.

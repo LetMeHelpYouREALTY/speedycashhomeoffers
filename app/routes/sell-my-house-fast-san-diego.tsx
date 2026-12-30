@@ -275,7 +275,7 @@ export default function SellMyHouseFastSanDiego() {
                   • <strong>Outdoor Recreation:</strong> Beaches, mountains, deserts, and parks.
                 </li>
                 <li>
-                  • <strong>Nearby Public Schools:</strong> Top-rated public and private schools.
+                  • <strong>Nearby Public Schools:</strong> Public and private schools.
                 </li>
                 <li>
                   • <strong>Cultural Attractions:</strong> Museums, theaters, and cultural centers.

@@ -164,11 +164,10 @@ export default function Neighborhoods() {
               <div className="p-6">
                 <h3 className="text-xl font-semibold mb-2">Henderson</h3>
                 <p className="text-gray-600 mb-4">
-                  City with parks, recreation, and excellent amenities. Great for{" "}
+                  City with parks, recreation, and excellent amenities. Popular with{" "}
                   <a href="/investors" className="text-orange-600 hover:text-orange-800 underline">
                     real estate investors
-                  </a>{" "}
-                  and families.
+                  </a>.
                 </p>
                 <div className="space-y-2 text-sm text-gray-600">
                   <div className="flex justify-between">
@@ -250,7 +249,7 @@ export default function Neighborhoods() {
               </div>
               <h3 className="text-xl font-semibold mb-2">Nearby Public Schools</h3>
               <p className="text-gray-600">
-                Excellent public and private schools with high ratings and test scores.
+                Public and private schools nearby. Check zoning with CCSD for each address.
               </p>
             </div>
             <div className="text-center">
@@ -468,11 +467,9 @@ export default function Neighborhoods() {
                 entertainment and gaming.
               </p>
               <p className="text-gray-600">
-                Education is a priority in Summerlin, with access to some of the highest-rated
-                schools in Nevada. The area is served by the Clark County School District, with many
-                schools earning top ratings. Private school options are also available. For
-                families, Summerlin offers numerous youth sports programs, community centers, and
-                events throughout the year.
+                The area is served by the Clark County School District; check zoning with CCSD for
+                each address. Private school options are also available. Summerlin offers numerous
+                youth sports programs, community centers, and events throughout the year.
               </p>
             </div>
             <div>
@@ -481,15 +478,14 @@ export default function Neighborhoods() {
               </h3>
               <p className="text-gray-600 mb-4">
                 Henderson, Nevada's second-largest city, offers a perfect blend of suburban comfort
-                and urban convenience. Located just southeast of Las Vegas, Henderson has
-                published its crime data online through Henderson Police, making it easy
-                choice for families. The city has invested heavily in parks, recreation facilities,
-                and community programs, creating an environment where families can thrive.
+                and urban convenience. Located just southeast of Las Vegas, Henderson has invested
+                heavily in parks, recreation facilities, and community programs. Crime data is
+                public. See the police department's crime map.
               </p>
               <p className="text-gray-600 mb-4">
                 The city features over 60 parks, including the beautiful Lake Las Vegas area, which
                 offers resort-style living with a man-made lake, golf courses, and luxury amenities.
-                Henderson's Green Valley area is particularly popular, offering established
+                Henderson's Green Valley area is particularly popular, offering
                 neighborhoods with mature landscaping, nearby public schools, and convenient access to
                 shopping and dining.
               </p>
@@ -503,27 +499,26 @@ export default function Neighborhoods() {
             </div>
             <div>
               <h3 className="text-2xl font-semibold mb-4 text-gray-900">
-                Green Valley: Established Excellence
+                Green Valley: Mature Landscaping, 1980s-1990s Homes
               </h3>
               <p className="text-gray-600 mb-4">
-                Green Valley, located within Henderson, represents one of the most established and
+                Green Valley, located within Henderson, is one of the most
                 desirable communities in the Las Vegas area. Developed primarily in the 1980s and
                 1990s, Green Valley features older neighborhoods with tree-lined streets,
-                well-maintained homes, and a strong sense of community. The area has aged
+                well-maintained homes, and mature landscaping. The area has aged
                 gracefully, with property values that have consistently appreciated over the
                 decades.
               </p>
               <p className="text-gray-600 mb-4">
                 The Green Valley Ranch area, developed more recently, offers newer homes and modern
-                amenities while maintaining the established character of the broader Green Valley
+                amenities while keeping the look of the broader Green Valley
                 community. The area features the Green Valley Ranch Resort Spa and Casino, providing
                 entertainment and dining options, plus the District at Green Valley Ranch, a popular
                 shopping and dining destination.
               </p>
               <p className="text-gray-600">
-                Green Valley's schools are highly rated, with many earning A and A+ ratings. The
-                area is particularly attractive to families seeking older neighborhoods with
-                proven track records for property values and quality of life. The mature landscaping
+                Green Valley is served by the Clark County School District; check zoning with CCSD
+                for each address. The mature landscaping
                 and community amenities create an environment that feels settled and permanent,
                 rather than newly developed.
               </p>
@@ -551,24 +546,20 @@ export default function Neighborhoods() {
                   Consider Your Lifestyle and Priorities
                 </h3>
                 <p className="text-gray-600">
-                  Different neighborhoods cater to different lifestyles. If you're a family with
-                  children, you'll prioritize schools, parks, and safety. If you're a young
-                  professional, you might value proximity to employment centers, nightlife, and
-                  urban amenities. Retirees often seek quiet, low-maintenance communities with
-                  access to healthcare and recreational facilities. Dr. Duffy will help you identify
+                  Different neighborhoods offer different features: parks and trails, commute
+                  times to employment centers, nightlife and urban amenities, low-maintenance homes,
+                  and access to healthcare and recreational facilities. Dr. Duffy will help you identify
                   neighborhoods that align with your specific lifestyle needs and priorities.
                 </p>
               </div>
               <div>
                 <h3 className="text-xl font-semibold mb-3 text-gray-900">
-                  Evaluate School Quality and Options
+                  Check School Assignments
                 </h3>
                 <p className="text-gray-600">
-                  For families, school quality is often the most important factor in neighborhood
-                  selection. Las Vegas area schools vary significantly in ratings and performance.
-                  Dr. Duffy can help you understand school ratings, test scores, and educational
-                  options in different neighborhoods. She'll also help you understand school
-                  boundaries and how they might affect your home purchase decision.
+                  School assignments depend on the address. Check zoning with CCSD for each home
+                  you are considering. Dr. Duffy can help you find the school boundary information
+                  for a specific address.
                 </p>
               </div>
               <div>
