@@ -146,10 +146,6 @@ export default function Neighborhoods() {
                     <span>Walk Score:</span>
                     <span className="font-semibold">78</span>
                   </div>
-                  <div className="flex justify-between">
-                    <span>Schools:</span>
-                    <span className="font-semibold">A+</span>
-                  </div>
                 </div>
                 <a
                   href="/contact"
@@ -178,10 +174,6 @@ export default function Neighborhoods() {
                     <span>Walk Score:</span>
                     <span className="font-semibold">45</span>
                   </div>
-                  <div className="flex justify-between">
-                    <span>Schools:</span>
-                    <span className="font-semibold">A</span>
-                  </div>
                 </div>
                 <a
                   href="/contact"
@@ -206,10 +198,6 @@ export default function Neighborhoods() {
                   <div className="flex justify-between">
                     <span>Walk Score:</span>
                     <span className="font-semibold">52</span>
-                  </div>
-                  <div className="flex justify-between">
-                    <span>Schools:</span>
-                    <span className="font-semibold">A-</span>
                   </div>
                 </div>
                 <a
