@@ -558,7 +558,7 @@ export default function App() {
               founder: {
                 "@type": "Person",
                 "@id": "https://www.speedycashhomeoffers.com/#founder",
-                name: "Dr. Janet Duffy",
+                name: "Dr. Jan Duffy",
                 jobTitle: "Founder & CEO",
                 description:
                   "Licensed since 2008 · 35 years in Las Vegas, Dr. Duffy leads our team with expertise and compassion",
@@ -660,13 +660,6 @@ export default function App() {
                   },
                 ],
               },
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "4.9",
-                reviewCount: "500",
-                bestRating: "5",
-                worstRating: "1",
-              },
               award: "A+ Better Business Bureau Rating",
               knowsAbout: [
                 "Cash Home Buying",
@@ -680,7 +673,7 @@ export default function App() {
             }),
           }}
         />
-        {/* Knowledge Graph - Person Schema for Dr. Janet Duffy (Enhanced for E-E-A-T) */}
+        {/* Knowledge Graph - Person Schema for Dr. Jan Duffy (Enhanced for E-E-A-T) */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -688,14 +681,14 @@ export default function App() {
               "@context": "https://schema.org",
               "@type": "Person",
               "@id": "https://www.speedycashhomeoffers.com/#founder",
-              name: "Dr. Janet Duffy",
+              name: "Dr. Jan Duffy",
               jobTitle: "Founder & CEO",
               worksFor: {
                 "@id": "https://www.speedycashhomeoffers.com/#organization",
               },
               url: "https://www.speedycashhomeoffers.com/meet-the-team",
               description:
-                "Licensed since 2008 · 35 years in Las Vegas, Dr. Janet Duffy is the founder and CEO of Speedy Cash Home Offers, specializing in helping homeowners sell their properties quickly for cash.",
+                "Licensed since 2008 · 35 years in Las Vegas, Dr. Jan Duffy is the founder and CEO of Speedy Cash Home Offers, specializing in helping homeowners sell their properties quickly for cash.",
               email: "DrDuffy@SpeedyCashHomeOffers.com",
               telephone: "+1-702-500-1981",
               address: {

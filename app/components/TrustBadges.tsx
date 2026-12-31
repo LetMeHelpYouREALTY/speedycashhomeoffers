@@ -42,7 +42,6 @@ export default function TrustBadges({ className = "" }: TrustBadgesProps) {
             </div>
             <div className="text-center">
               <div className="text-sm font-semibold text-gray-900">Google Verified</div>
-              <div className="text-xs text-gray-600">4.9★ Rating</div>
             </div>
           </div>
 

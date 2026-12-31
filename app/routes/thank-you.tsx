@@ -48,7 +48,7 @@ export default function ThankYou() {
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-6 text-gray-900">What Happens Next?</h2>
             <p className="text-lg text-gray-600 mb-8">
-              Thank you for reaching out to Speedy Cash Home Offers! Dr. Janet Duffy and our team
+              Thank you for reaching out to Speedy Cash Home Offers! Dr. Jan Duffy and our team
               are excited to help you with your home selling needs.
             </p>
           </div>
@@ -126,7 +126,7 @@ export default function ThankYou() {
                 today's market.
               </p>
               <p className="text-gray-600">
-                During this review, Dr. Janet Duffy or one of our team members will assess your
+                During this review, Dr. Jan Duffy or one of our team members will assess your
                 property based on location, condition, market trends, and comparable sales in your
                 neighborhood. This initial evaluation helps us prepare for the property walkthrough
                 and ensures we can provide you with accurate information during our conversation.
@@ -296,7 +296,7 @@ export default function ThankYou() {
                 Local Market Expertise Since 2008
               </h3>
               <p className="text-gray-600 mb-4">
-                Dr. Janet Duffy has been licensed since 2008 · 35 years in Las Vegas, specifically in the
+                Dr. Jan Duffy has been licensed since 2008 · 35 years in Las Vegas, specifically in the
                 Las Vegas and Southern California markets. This deep local knowledge means we
                 understand neighborhood trends, property values, market cycles, and what makes a
                 property valuable in different areas.

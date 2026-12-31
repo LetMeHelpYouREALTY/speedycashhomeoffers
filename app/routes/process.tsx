@@ -8,14 +8,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "5-step process to sell house fast for cash! Dr. Janet Duffy's proven method: no repairs, no fees, no hassle. Get cash offer in 24hrs. Learn more!",
+        "5-step process to sell house fast for cash! Dr. Jan Duffy's proven method: no repairs, no fees, no hassle. Get cash offer in 24hrs. Learn more!",
     },
     {
       name: "keywords",
       content:
-        "home buying process, sell house fast Las Vegas, cash home buying process, sell house as is, Dr Janet Duffy, Speedy Cash Home Offers",
+        "home buying process, sell house fast Las Vegas, cash home buying process, sell house as is, Dr Jan Duffy, Speedy Cash Home Offers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/process" },
     { property: "og:title", content: "Our 5-Step Home Buying Process | Speedy Cash Home Offers" },
@@ -759,7 +759,7 @@ export default function Process() {
           <h2 className="text-3xl font-bold mb-6">Ready to Start Our Simple 5-Step Process?</h2>
           <p className="text-xl mb-8">
             Call us today at (702) 500-1981 for an offer in as little as 24 hours. It's Quick and
-            Easy! Dr. Janet Duffy and her experienced team are ready to help you sell your house
+            Easy! Dr. Jan Duffy and her experienced team are ready to help you sell your house
             fast for cash, regardless of its condition or your circumstances.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

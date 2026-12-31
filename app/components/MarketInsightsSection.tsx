@@ -123,7 +123,7 @@ export default function MarketInsightsSection({
               </h3>
               <p className="text-gray-600 mb-4">
                 We're updating our market insights. Check back soon for the latest real estate
-                trends and analysis from Dr. Janet Duffy.
+                trends and analysis from Dr. Jan Duffy.
               </p>
               <div className="text-sm text-gray-500">
                 <p>In the meantime, contact us for personalized market analysis:</p>
@@ -178,11 +178,11 @@ export default function MarketInsightsSection({
     "@context": "https://schema.org",
     "@type": "Blog",
     name: "Real Estate Market Insights",
-    description: "Latest real estate market insights and analysis from Dr. Janet Duffy",
+    description: "Latest real estate market insights and analysis from Dr. Jan Duffy",
     url: "https://www.speedycashhomeoffers.com/market-insights",
     author: {
       "@type": "Person",
-      name: "Dr. Janet Duffy",
+      name: "Dr. Jan Duffy",
       jobTitle: "Founder & CEO",
       worksFor: {
         "@type": "Organization",
@@ -221,7 +221,7 @@ export default function MarketInsightsSection({
           <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gray-900">{title}</h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Stay informed with expert real estate insights, market trends, and analysis from Dr.
-            Janet Duffy. Get the latest updates on Las Vegas and Southern California real estate
+            Jan Duffy. Get the latest updates on Las Vegas and Southern California real estate
             markets.
           </p>
         </header>
@@ -247,7 +247,7 @@ export default function MarketInsightsSection({
         <footer className="text-center mt-12">
           <div className="bg-white rounded-lg shadow-md p-6 max-w-2xl mx-auto">
             <p className="text-sm text-gray-600 mb-4">
-              Stay informed with the latest real estate market insights from Dr. Janet Duffy.
+              Stay informed with the latest real estate market insights from Dr. Jan Duffy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <a

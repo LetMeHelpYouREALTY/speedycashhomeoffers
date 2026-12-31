@@ -7,14 +7,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Expert real estate market insights, analysis, and professional guidance for Las Vegas and Southern California markets from Dr. Janet Duffy. Stay informed with current market data and trends.",
+        "Expert real estate market insights, analysis, and professional guidance for Las Vegas and Southern California markets from Dr. Jan Duffy. Stay informed with current market data and trends.",
     },
     {
       name: "keywords",
       content:
-        "real estate market insights, Las Vegas real estate market, Southern California real estate, market analysis, Dr Janet Duffy insights, real estate trends",
+        "real estate market insights, Las Vegas real estate market, Southern California real estate, market analysis, Dr Jan Duffy insights, real estate trends",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -25,7 +25,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Expert insights, market analysis, and professional guidance for Las Vegas and California real estate markets from Dr. Janet Duffy.",
+        "Expert insights, market analysis, and professional guidance for Las Vegas and California real estate markets from Dr. Jan Duffy.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/market-insights" },
@@ -39,7 +39,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Expert insights, market analysis, and professional guidance for Las Vegas and California real estate markets from Dr. Janet Duffy.",
+        "Expert insights, market analysis, and professional guidance for Las Vegas and California real estate markets from Dr. Jan Duffy.",
     },
     {
       name: "twitter:image",
@@ -70,7 +70,7 @@ export default function MarketInsights() {
                 "Current market data for Las Vegas and Southern California real estate markets",
               creator: {
                 "@type": "Person",
-                name: "Dr. Janet Duffy",
+                name: "Dr. Jan Duffy",
                 jobTitle: "Founder & CEO",
               },
               license: "https://www.speedycashhomeoffers.com/terms-of-service",
@@ -132,7 +132,7 @@ export default function MarketInsights() {
               Current Real Estate Market Overview
             </h2>
             <p className="text-lg text-gray-600 max-w-4xl mx-auto">
-              Stay ahead of the market with Dr. Janet Duffy's expert analysis of Las Vegas and
+              Stay ahead of the market with Dr. Jan Duffy's expert analysis of Las Vegas and
               Southern California real estate trends. Our comprehensive market insights provide you
               with the data and analysis needed to make informed decisions about your property.
               Whether you're considering selling your home, investing in real estate, or simply want
@@ -415,7 +415,7 @@ export default function MarketInsights() {
             TV Market Segments and Expert Analysis
           </h2>
           <p className="text-center text-gray-600 mb-12 max-w-4xl mx-auto">
-            Stay up to date with Dr. Janet Duffy's latest television appearances and featured expert
+            Stay up to date with Dr. Jan Duffy's latest television appearances and featured expert
             market analysis. Our media segments provide valuable insights into current real estate
             trends, market conditions, and practical advice for homeowners looking to sell their
             properties in Las Vegas and Southern California.
@@ -429,7 +429,7 @@ export default function MarketInsights() {
               <h3 className="text-lg font-semibold mb-2">Selling Without Stress</h3>
               <p className="text-sm text-gray-500 mb-4">July 22, 2025</p>
               <p className="text-gray-600 text-sm">
-                Dr. Janet Duffy discusses how to sell your home without the traditional stress and
+                Dr. Jan Duffy discusses how to sell your home without the traditional stress and
                 complications, providing practical strategies for homeowners in Los Angeles and
                 surrounding areas.
               </p>
@@ -512,7 +512,7 @@ export default function MarketInsights() {
           </h2>
           <p className="text-center text-gray-600 mb-12 max-w-4xl mx-auto">
             Stay up to date with our latest radio segments featuring real estate insights and
-            current market information. Dr. Janet Duffy regularly appears on various radio programs
+            current market information. Dr. Jan Duffy regularly appears on various radio programs
             to discuss market trends, selling strategies, and provide expert commentary on real
             estate conditions affecting homeowners across Las Vegas and Southern California.
           </p>
@@ -521,7 +521,7 @@ export default function MarketInsights() {
             <div className="bg-white rounded-lg p-6">
               <h3 className="text-lg font-semibold mb-2">KOST: Damon Lines on Climate Change</h3>
               <p className="text-gray-600 mb-4">
-                Dr. Janet Duffy discusses how climate change can affect the real estate market,
+                Dr. Jan Duffy discusses how climate change can affect the real estate market,
                 including impacts on property values and selling strategies in affected areas.
               </p>
               <div className="flex items-center justify-between">
@@ -537,7 +537,7 @@ export default function MarketInsights() {
                 ESPN: Sell your house quickly to Speedy Cash Home Offers
               </h3>
               <p className="text-gray-600 mb-4">
-                Listen to Dr. Janet Duffy explain how to sell your house fast to us, including the
+                Listen to Dr. Jan Duffy explain how to sell your house fast to us, including the
                 benefits of working with cash home buyers versus traditional real estate agents.
               </p>
               <div className="flex items-center justify-between">
@@ -595,7 +595,7 @@ export default function MarketInsights() {
             Ready to Take Advantage of Current Market Conditions?
           </h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+            Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
             days. Get expert market insights and a fair cash offer today! Our comprehensive market
             analysis helps us provide competitive offers that reflect current market conditions in
             Las Vegas and Southern California.

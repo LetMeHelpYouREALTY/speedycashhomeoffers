@@ -10,18 +10,18 @@ export default function AuthorBio({ showFullBio = false, className = "" }: Autho
         <div className="flex-shrink-0">
           <img
             src="/images/dr-janet-duffy.webp"
-            alt="Dr. Janet Duffy, Founder & CEO of Speedy Cash Home Offers"
+            alt="Dr. Jan Duffy, Founder & CEO of Speedy Cash Home Offers"
             className="w-20 h-20 rounded-full object-cover border-2 border-blue-200"
             loading="lazy"
           />
         </div>
         <div className="flex-1">
-          <h3 className="text-xl font-semibold text-gray-900 mb-2">Dr. Janet Duffy</h3>
+          <h3 className="text-xl font-semibold text-gray-900 mb-2">Dr. Jan Duffy</h3>
           <p className="text-blue-600 font-medium mb-3">Founder & CEO, Speedy Cash Home Offers</p>
 
           <div className="space-y-3 text-gray-600">
             <p className="text-sm">
-              <strong>Licensed Since 2008:</strong> Dr. Janet Duffy has been helping Las Vegas
+              <strong>Licensed Since 2008:</strong> Dr. Jan Duffy has been helping Las Vegas
               homeowners sell their properties quickly and efficiently.
             </p>
 
@@ -83,7 +83,7 @@ export default function AuthorBio({ showFullBio = false, className = "" }: Autho
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Person",
-            name: "Dr. Janet Duffy",
+            name: "Dr. Jan Duffy",
             jobTitle: "Founder & CEO",
             worksFor: {
               "@type": "Organization",

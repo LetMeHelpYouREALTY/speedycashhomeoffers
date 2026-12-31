@@ -8,21 +8,21 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Read our real estate blog for home selling tips and market insights. Learn how to sell your house fast for cash in Las Vegas and Southern California with Dr. Janet Duffy's expert advice.",
+        "Read our real estate blog for home selling tips and market insights. Learn how to sell your house fast for cash in Las Vegas and Southern California with Dr. Jan Duffy's expert advice.",
     },
     {
       name: "keywords",
       content:
-        "real estate blog, home selling tips, sell house fast Las Vegas, cash home buyers blog, Dr Janet Duffy blog, real estate advice",
+        "real estate blog, home selling tips, sell house fast Las Vegas, cash home buyers blog, Dr Jan Duffy blog, real estate advice",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/blog" },
     { property: "og:title", content: "Real Estate Blog | Speedy Cash Home Offers" },
     {
       property: "og:description",
       content:
-        "Read our blog for home selling tips and real estate insights. Learn how to sell your house fast for cash with Dr. Janet Duffy's expert advice.",
+        "Read our blog for home selling tips and real estate insights. Learn how to sell your house fast for cash with Dr. Jan Duffy's expert advice.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/blog" },
@@ -36,7 +36,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Read our blog for home selling tips and real estate insights. Learn how to sell your house fast for cash with Dr. Janet Duffy's expert advice.",
+        "Read our blog for home selling tips and real estate insights. Learn how to sell your house fast for cash with Dr. Jan Duffy's expert advice.",
     },
     {
       name: "twitter:image",
@@ -60,7 +60,7 @@ export default function Blog() {
             "@type": "Blog",
             name: "Speedy Cash Home Offers Blog",
             description:
-              "Real estate blog featuring home selling tips and market insights from Dr. Janet Duffy",
+              "Real estate blog featuring home selling tips and market insights from Dr. Jan Duffy",
             url: "https://www.speedycashhomeoffers.com/blog",
             publisher: {
               "@type": "Organization",
@@ -72,7 +72,7 @@ export default function Blog() {
             },
             author: {
               "@type": "Person",
-              name: "Dr. Janet Duffy",
+              name: "Dr. Jan Duffy",
               jobTitle: "Founder & CEO",
             },
             blogPost: [
@@ -80,11 +80,11 @@ export default function Blog() {
                 "@type": "BlogPosting",
                 headline: "Selling an Unsellable Home or Property",
                 description:
-                  "Learn how Dr. Janet Duffy helps homeowners sell properties that traditional real estate agents won't touch.",
+                  "Learn how Dr. Jan Duffy helps homeowners sell properties that traditional real estate agents won't touch.",
                 datePublished: "2025-09-10",
                 author: {
                   "@type": "Person",
-                  name: "Dr. Janet Duffy",
+                  name: "Dr. Jan Duffy",
                 },
               },
               {
@@ -95,7 +95,7 @@ export default function Blog() {
                 datePublished: "2025-07-28",
                 author: {
                   "@type": "Person",
-                  name: "Dr. Janet Duffy",
+                  name: "Dr. Jan Duffy",
                 },
               },
             ],
@@ -109,7 +109,7 @@ export default function Blog() {
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">Real Estate Blog</h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+              Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
               days. We buy houses for cash and there is no obligation, so contact us today or read
               our online reviews!
             </p>
@@ -137,7 +137,7 @@ export default function Blog() {
             </h2>
             <p className="text-lg text-gray-600 max-w-4xl mx-auto">
               Welcome to the Speedy Cash Home Offers blog, your trusted source for real estate
-              insights, home selling strategies, and market analysis. Led by Dr. Janet Duffy, licensed since 2008 · 35 years in Las Vegas across Las Vegas and Southern California markets,
+              insights, home selling strategies, and market analysis. Led by Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas across Las Vegas and Southern California markets,
               our blog provides valuable information to help homeowners make informed decisions
               about selling their properties. Whether you're facing foreclosure, dealing with an
               inherited property, going through a divorce, or simply want to avoid the traditional
@@ -228,7 +228,7 @@ export default function Blog() {
                   Selling an Unsellable Home or Property
                 </h3>
                 <p className="text-gray-600 text-sm mb-4">
-                  Learn how Dr. Janet Duffy helps homeowners sell properties that traditional real
+                  Learn how Dr. Jan Duffy helps homeowners sell properties that traditional real
                   estate agents won't touch. From hoarder homes to properties with major damage, we
                   buy houses in any condition throughout Las Vegas and Southern California.
                 </p>
@@ -306,7 +306,7 @@ export default function Blog() {
                   Sell Your House Today to Trusted Las Vegas Real Estate Cash Buyers
                 </h3>
                 <p className="text-gray-600 text-sm mb-4">
-                  Why choose Dr. Janet Duffy and Speedy Cash Home Offers? Learn about our proven
+                  Why choose Dr. Jan Duffy and Speedy Cash Home Offers? Learn about our proven
                   track record and commitment to fair, fast transactions in Las Vegas and Southern
                   California markets.
                 </p>
@@ -495,7 +495,7 @@ export default function Blog() {
               </div>
               <h3 className="text-lg font-semibold mb-2">Expert Insights</h3>
               <p className="text-gray-600">
-                Real estate experience since 2008 from Dr. Janet Duffy
+                Real estate experience since 2008 from Dr. Jan Duffy
               </p>
             </div>
             <div className="text-center">
@@ -576,7 +576,7 @@ export default function Blog() {
             Stay Updated with Real Estate Tips
           </h2>
           <p className="text-lg text-gray-600 mb-8">
-            Get the latest home selling tips and market insights from Dr. Janet Duffy delivered to
+            Get the latest home selling tips and market insights from Dr. Jan Duffy delivered to
             your inbox. Stay informed about Las Vegas and Southern California real estate trends,
             cash home buying opportunities, and expert advice for selling your property quickly and
             efficiently.
@@ -668,7 +668,7 @@ export default function Blog() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Sell Your House Fast?</h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+            Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
             days. We buy houses for cash and there is no obligation, so contact us today! Let our
             blog insights guide you toward making the best decision for your property sale.
           </p>

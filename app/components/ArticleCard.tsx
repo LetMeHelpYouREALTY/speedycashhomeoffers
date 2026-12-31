@@ -59,7 +59,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
             datePublished: article.pubDate,
             author: {
               "@type": "Person",
-              name: "Dr. Janet Duffy",
+              name: "Dr. Jan Duffy",
               jobTitle: "Founder & CEO",
               worksFor: {
                 "@type": "Organization",
@@ -275,7 +275,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
                 />
               </svg>
               <span>
-                By <strong className="text-gray-700">Dr. Janet Duffy</strong> - Speedy Cash Home
+                By <strong className="text-gray-700">Dr. Jan Duffy</strong> - Speedy Cash Home
                 Offers
               </span>
             </div>

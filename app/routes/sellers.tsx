@@ -11,14 +11,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Sell your Las Vegas home fast for cash with no repairs needed, no fees, and closing in 7 days. Dr. Janet Duffy offers fair cash offers for houses in any condition. Specializing in North/East Vegas. Get your free valuation today.",
+        "Sell your Las Vegas home fast for cash with no repairs needed, no fees, and closing in 7 days. Dr. Jan Duffy offers fair cash offers for houses in any condition. Specializing in North/East Vegas. Get your free valuation today.",
     },
     {
       name: "keywords",
       content:
-        "sell house fast Las Vegas, cash home buyers Las Vegas, sell house as is Las Vegas, no repairs needed, fast cash offer Las Vegas, Dr Janet Duffy, cash home buyers, sell house fast, North Las Vegas, East Las Vegas, sell house cash, Las Vegas cash buyers, distressed property buyers, inherited property buyers, foreclosure help Las Vegas, fast home sale Las Vegas, we buy houses Las Vegas, cash for houses Las Vegas",
+        "sell house fast Las Vegas, cash home buyers Las Vegas, sell house as is Las Vegas, no repairs needed, fast cash offer Las Vegas, Dr Jan Duffy, cash home buyers, sell house fast, North Las Vegas, East Las Vegas, sell house cash, Las Vegas cash buyers, distressed property buyers, inherited property buyers, foreclosure help Las Vegas, fast home sale Las Vegas, we buy houses Las Vegas, cash for houses Las Vegas",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/sellers" },
     {
@@ -28,7 +28,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Sell your Las Vegas home fast for cash with no repairs needed. Fair cash offers in 24 hours. Close in 7 days. Dr. Janet Duffy helps Las Vegas homeowners sell quickly and easily.",
+        "Sell your Las Vegas home fast for cash with no repairs needed. Fair cash offers in 24 hours. Close in 7 days. Dr. Jan Duffy helps Las Vegas homeowners sell quickly and easily.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/sellers" },
@@ -83,13 +83,6 @@ export default function Sellers() {
                 postalCode: "89156",
                 addressCountry: "US",
               },
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "4.9",
-                reviewCount: "500",
-                bestRating: "5",
-                worstRating: "1",
-              },
             },
             serviceType: "Cash Home Buying",
             areaServed: [
@@ -124,7 +117,7 @@ export default function Sellers() {
             "@type": "WebPage",
             name: "Sell Your Home Fast | Speedy Cash Home Offers",
             description:
-              "Get a fast, fair cash offer for your Las Vegas home. No repairs, no fees, no waiting. Dr. Janet Duffy helps homeowners sell quickly.",
+              "Get a fast, fair cash offer for your Las Vegas home. No repairs, no fees, no waiting. Dr. Jan Duffy helps homeowners sell quickly.",
             url: "https://www.speedycashhomeoffers.com/sellers",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -150,7 +143,7 @@ export default function Sellers() {
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">Sell Your Home Fast</h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Get a fair cash offer in 24 hours. No repairs, no fees, no waiting. Dr. Janet Duffy
+              Get a fair cash offer in 24 hours. No repairs, no fees, no waiting. Dr. Jan Duffy
               makes selling your Las Vegas home simple and stress-free.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -489,7 +482,7 @@ export default function Sellers() {
           <div className="max-w-4xl mx-auto">
             <p className="text-lg text-gray-600 mb-8">
               At Speedy Cash Home Offers, we use a comprehensive evaluation process to determine
-              fair cash offers for your property. Our team, led by Dr. Janet Duffy, licensed since 2008 · 35 years in Las Vegas, considers multiple factors to ensure you
+              fair cash offers for your property. Our team, led by Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas, considers multiple factors to ensure you
               receive a competitive offer that reflects your home's true value.
             </p>
             <div className="space-y-6">
@@ -563,7 +556,7 @@ export default function Sellers() {
                 particularly advantageous for sellers. With a diverse economy driven by tourism,
                 entertainment, and growing tech sectors, property values in Las Vegas can fluctuate
                 based on market conditions, location, and property condition. North Las Vegas and East
-                Las Vegas neighborhoods, where Dr. Janet Duffy specializes, offer excellent
+                Las Vegas neighborhoods, where Dr. Jan Duffy specializes, offer excellent
                 opportunities for both sellers and cash buyers.
               </p>
               <p className="text-gray-600 mb-4">
@@ -640,7 +633,7 @@ export default function Sellers() {
                 Step 2: Comprehensive Market Analysis
               </h3>
               <p className="text-gray-600 mb-4">
-                After the property walkthrough, Dr. Janet Duffy and our team conduct a thorough
+                After the property walkthrough, Dr. Jan Duffy and our team conduct a thorough
                 market analysis using Dr. Duffy's real estate experience since 2008. We review
                 recent comparable sales in your neighborhood, analyze current market trends, assess
                 property condition factors, and consider location-specific advantages or challenges.
@@ -773,10 +766,10 @@ export default function Sellers() {
                 repairs before selling.
               </p>
               <h3 className="text-xl font-semibold mb-4 text-gray-900 mt-6">
-                Working with Dr. Janet Duffy: Licensed Since 2008
+                Working with Dr. Jan Duffy: Licensed Since 2008
               </h3>
               <p className="text-gray-600 mb-4">
-                Dr. Janet Duffy has been licensed since 2008 · 35 years in Las Vegas, specifically in the Las
+                Dr. Jan Duffy has been licensed since 2008 · 35 years in Las Vegas, specifically in the Las
                 Vegas market. This deep local knowledge means she understands neighborhood trends,
                 property values, market cycles, and what makes a property valuable in different Las
                 Vegas areas. This expertise directly benefits you through more accurate valuations and

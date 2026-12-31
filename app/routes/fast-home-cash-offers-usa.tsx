@@ -15,7 +15,7 @@ export const meta: Route.MetaFunction = () => {
       content:
         "fast home cash offers usa, cash offers for houses usa, fast cash home buyers, sell house fast usa, cash home offers nationwide, quick cash offers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -95,11 +95,6 @@ export default function FastHomeCashOffersUSA() {
                 areaServed: {
                   "@type": "Country",
                   name: "United States",
-                },
-                aggregateRating: {
-                  "@type": "AggregateRating",
-                  ratingValue: "4.9",
-                  reviewCount: "500",
                 },
               },
               areaServed: {
@@ -402,8 +397,8 @@ export default function FastHomeCashOffersUSA() {
             </p>
             <p className="text-gray-700 mb-4">
               At Speedy Cash Home Offers, we've been providing fast home cash offers USA services
-              for over a decade. Our founder, Dr. Janet Duffy, has been licensed since 2008, with 35 years in Las Vegas, and brings that experience to every transaction. We've earned an A+ rating from the Better Business
-              Bureau and maintain a 4.9-star rating from over 500 satisfied customers. This track
+              for over a decade. Our founder, Dr. Jan Duffy, has been licensed since 2008, with 35 years in Las Vegas, and brings that experience to every transaction. We've earned an A+ rating from the Better Business
+              Bureau. This track
               record demonstrates our commitment to providing excellent fast home cash offers USA
               services.
             </p>

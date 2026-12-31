@@ -351,9 +351,9 @@
     }
   },
   "reactRouterConfig": {
-    "appDirectory": "/home/claude/speedycashhomeoffers/app",
+    "appDirectory": "/home/user/speedycashhomeoffers/app",
     "basename": "/",
-    "buildDirectory": "/home/claude/speedycashhomeoffers/build",
+    "buildDirectory": "/home/user/speedycashhomeoffers/build",
     "future": {
       "v8_middleware": false,
       "unstable_optimizeDeps": false,

@@ -4,25 +4,25 @@ import type { Route } from "./+types/about";
 
 export const meta: Route.MetaFunction = () => {
   return [
-    { title: "About Dr. Janet Duffy | Speedy Cash Home Offers" },
+    { title: "About Dr. Jan Duffy | Speedy Cash Home Offers" },
     {
       name: "description",
       content:
-        "Meet Dr. Janet Duffy, Las Vegas's most trusted real estate professional. Licensed since 2008 · 35 years in Las Vegas, helping homeowners sell fast and get fair cash offers.",
+        "Meet Dr. Jan Duffy, Las Vegas's most trusted real estate professional. Licensed since 2008 · 35 years in Las Vegas, helping homeowners sell fast and get fair cash offers.",
     },
     {
       name: "keywords",
       content:
-        "Dr Janet Duffy, Las Vegas real estate professional, cash home buyers Las Vegas, Ph.D. in Research, licensed real estate broker, Speedy Cash Home Offers",
+        "Dr Jan Duffy, Las Vegas real estate professional, cash home buyers Las Vegas, Ph.D. in Research, licensed real estate broker, Speedy Cash Home Offers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/about" },
-    { property: "og:title", content: "About Dr. Janet Duffy | Speedy Cash Home Offers" },
+    { property: "og:title", content: "About Dr. Jan Duffy | Speedy Cash Home Offers" },
     {
       property: "og:description",
       content:
-        "Meet Dr. Janet Duffy, Las Vegas's most trusted real estate professional. Licensed since 2008 · 35 years in Las Vegas, helping homeowners sell fast and get fair cash offers.",
+        "Meet Dr. Jan Duffy, Las Vegas's most trusted real estate professional. Licensed since 2008 · 35 years in Las Vegas, helping homeowners sell fast and get fair cash offers.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/about" },
@@ -32,11 +32,11 @@ export const meta: Route.MetaFunction = () => {
     },
     { property: "og:site_name", content: "Speedy Cash Home Offers" },
     { name: "twitter:card", content: "summary_large_image" },
-    { name: "twitter:title", content: "About Dr. Janet Duffy | Speedy Cash Home Offers" },
+    { name: "twitter:title", content: "About Dr. Jan Duffy | Speedy Cash Home Offers" },
     {
       name: "twitter:description",
       content:
-        "Meet Dr. Janet Duffy, Las Vegas's most trusted real estate professional. Licensed since 2008 · 35 years in Las Vegas, helping homeowners sell fast.",
+        "Meet Dr. Jan Duffy, Las Vegas's most trusted real estate professional. Licensed since 2008 · 35 years in Las Vegas, helping homeowners sell fast.",
     },
     {
       name: "twitter:image",
@@ -56,9 +56,9 @@ export default function About() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "WebPage",
-            name: "About Dr. Janet Duffy | Speedy Cash Home Offers",
+            name: "About Dr. Jan Duffy | Speedy Cash Home Offers",
             description:
-              "Learn about Dr. Janet Duffy, Las Vegas's most trusted real estate professional licensed since 2008 · 35 years in Las Vegas. Ph.D. in Research, licensed broker.",
+              "Learn about Dr. Jan Duffy, Las Vegas's most trusted real estate professional licensed since 2008 · 35 years in Las Vegas. Ph.D. in Research, licensed broker.",
             url: "https://www.speedycashhomeoffers.com/about",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -70,12 +70,12 @@ export default function About() {
             about: {
               "@type": "Person",
               "@id": "https://www.speedycashhomeoffers.com/#founder",
-              name: "Dr. Janet Duffy",
+              name: "Dr. Jan Duffy",
             },
           }),
         }}
       />
-      {/* Person Schema for Dr. Janet Duffy */}
+      {/* Person Schema for Dr. Jan Duffy */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -83,7 +83,7 @@ export default function About() {
             "@context": "https://schema.org",
             "@type": "Person",
             "@id": "https://www.speedycashhomeoffers.com/#founder",
-            name: "Dr. Janet Duffy",
+            name: "Dr. Jan Duffy",
             alternateName: "Dr. Jan Duffy",
             jobTitle: "Founder & CEO",
             worksFor: {
@@ -133,13 +133,6 @@ export default function About() {
             "@id": "https://www.speedycashhomeoffers.com/#organization",
             name: "Speedy Cash Home Offers | Homes by Dr. Jan Duffy",
             url: "https://www.speedycashhomeoffers.com",
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.9",
-              reviewCount: "500",
-              bestRating: "5",
-              worstRating: "1",
-            },
           }),
         }}
       />
@@ -150,14 +143,14 @@ export default function About() {
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "AboutPage",
-            name: "About Dr. Janet Duffy",
+            name: "About Dr. Jan Duffy",
             description:
-              "Learn about Dr. Janet Duffy, Las Vegas's most trusted real estate professional with Licensed since 2008 · 35 years in Las Vegas, helping homeowners sell properties fast for cash.",
+              "Learn about Dr. Jan Duffy, Las Vegas's most trusted real estate professional with Licensed since 2008 · 35 years in Las Vegas, helping homeowners sell properties fast for cash.",
             url: "https://www.speedycashhomeoffers.com/about",
             mainEntity: {
               "@type": "Person",
               "@id": "https://www.speedycashhomeoffers.com/#founder",
-              name: "Dr. Janet Duffy",
+              name: "Dr. Jan Duffy",
             },
             publisher: {
               "@type": "Organization",
@@ -171,7 +164,7 @@ export default function About() {
       <section className="bg-gradient-to-r from-indigo-600 to-indigo-800 text-white py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">Meet Dr. Janet Duffy</h1>
+            <h1 className="text-4xl md:text-6xl font-bold mb-6">Meet Dr. Jan Duffy</h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
               Las Vegas's Most Trusted Real Estate Professional
             </p>
@@ -185,7 +178,7 @@ export default function About() {
               <a
                 href="tel:(702) 500-1981"
                 className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-indigo-600 transition-colors text-center"
-                aria-label="Call Dr. Janet Duffy at (702) 500-1981"
+                aria-label="Call Dr. Jan Duffy at (702) 500-1981"
               >
                 Call (702) 500-1981
               </a>
@@ -198,13 +191,6 @@ export default function About() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-indigo-600 mb-2">4.9</div>
-              <p className="text-gray-600">Star Rating</p>
-              <p className="text-sm text-gray-500">
-                From 500+ happy reviews on BBB, Google, and Yelp
-              </p>
-            </div>
             <div>
               <div className="text-4xl font-bold text-indigo-600 mb-2">Since 2008</div>
               <p className="text-gray-600">In Real Estate</p>
@@ -230,7 +216,7 @@ export default function About() {
                 Your Trusted Real Estate Partner
               </h2>
               <p className="text-lg text-gray-600 mb-6">
-                Dr. Janet Duffy, a Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas, helps Las Vegas homeowners sell their properties quickly and hassle-free. With a Ph.D. in Research and
+                Dr. Jan Duffy, a Las Vegas REALTOR® licensed since 2008 · 35 years in Las Vegas, helps Las Vegas homeowners sell their properties quickly and hassle-free. With a Ph.D. in Research and
                 extensive experience in the Las Vegas market, Dr. Duffy understands the unique
                 challenges homeowners face when selling their properties.
               </p>
@@ -311,7 +297,7 @@ export default function About() {
                 <div className="w-32 h-32 bg-indigo-100 rounded-full mx-auto mb-6 flex items-center justify-center">
                   <span className="text-4xl font-bold text-indigo-600">JD</span>
                 </div>
-                <h3 className="text-2xl font-semibold mb-2">Dr. Janet Duffy</h3>
+                <h3 className="text-2xl font-semibold mb-2">Dr. Jan Duffy</h3>
                 <p className="text-gray-600 mb-4">Founder & CEO</p>
                 <p className="text-sm text-gray-500 mb-6">
                   "My mission is to help Las Vegas homeowners sell their properties quickly, fairly,
@@ -419,7 +405,7 @@ export default function About() {
           </h2>
           <div className="max-w-4xl mx-auto">
             <p className="text-lg text-gray-600 mb-8">
-              Dr. Janet Duffy's extensive education and professional credentials set her apart in
+              Dr. Jan Duffy's extensive education and professional credentials set her apart in
               the Las Vegas real estate market. Her combination of academic achievement and
               practical experience provides clients with a unique advantage when buying or selling
               properties.
@@ -544,7 +530,7 @@ export default function About() {
       {/* CTA Section */}
       <section className="py-16 bg-indigo-600 text-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-3xl font-bold mb-6">Ready to Work with Dr. Janet Duffy?</h2>
+          <h2 className="text-3xl font-bold mb-6">Ready to Work with Dr. Jan Duffy?</h2>
           <p className="text-xl mb-8">
             Join hundreds of Las Vegas homeowners who chose the fast, fair, and simple way to sell.
           </p>
@@ -558,7 +544,7 @@ export default function About() {
             <a
               href="tel:(702) 500-1981"
               className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-indigo-600 transition-colors text-center"
-              aria-label="Call Dr. Janet Duffy at (702) 500-1981"
+              aria-label="Call Dr. Jan Duffy at (702) 500-1981"
             >
               Call (702) 500-1981
             </a>
@@ -570,7 +556,7 @@ export default function About() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-center mb-12 text-gray-900">
-            Dr. Janet Duffy's Professional Background and Expertise
+            Dr. Jan Duffy's Professional Background and Expertise
           </h2>
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div>
@@ -578,7 +564,7 @@ export default function About() {
                 Education and Credentials
               </h3>
               <p className="text-gray-600 mb-4">
-                Dr. Janet Duffy holds a Ph.D. in Research, providing her with deep
+                Dr. Jan Duffy holds a Ph.D. in Research, providing her with deep
                 theoretical knowledge and analytical skills that complement her extensive practical
                 experience. This advanced education enables her to understand complex market dynamics,
                 property valuation methodologies, and economic factors that influence real estate
@@ -604,7 +590,7 @@ export default function About() {
               </h3>
               <p className="text-gray-600 mb-4">
                 Licensed since 2008 · 35 years in Las Vegas, with deep experience in the Las Vegas market,
-                Dr. Janet Duffy has witnessed and navigated multiple market cycles, economic
+                Dr. Jan Duffy has witnessed and navigated multiple market cycles, economic
                 fluctuations, and neighborhood transformations. This long-term perspective allows her to
                 understand not just current market conditions, but also how neighborhoods and
                 property values have evolved over time.
@@ -645,7 +631,7 @@ export default function About() {
           </h2>
           <div className="max-w-4xl mx-auto">
             <p className="text-lg text-gray-600 mb-8">
-              Dr. Janet Duffy's commitment to excellence extends beyond individual transactions to
+              Dr. Jan Duffy's commitment to excellence extends beyond individual transactions to
               active involvement in the Las Vegas business community and professional organizations.
               Her participation in these groups reflects her dedication to maintaining high
               standards and staying connected with industry developments.

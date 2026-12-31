@@ -15,7 +15,7 @@ export const meta: Route.MetaFunction = () => {
       content:
         "fast home cash offers near me, cash buyers near me, local cash home buyers, sell house fast near me, cash offers local",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -111,13 +111,6 @@ export default function FastHomeCashOffersNearMe() {
                     name: "California",
                   },
                 ],
-                aggregateRating: {
-                  "@type": "AggregateRating",
-                  ratingValue: "4.9",
-                  reviewCount: "500",
-                  bestRating: "5",
-                  worstRating: "1",
-                },
                 priceRange: "$$",
                 openingHoursSpecification: {
                   "@type": "OpeningHoursSpecification",
@@ -179,11 +172,6 @@ export default function FastHomeCashOffersNearMe() {
                   name: "California",
                 },
               ],
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "4.9",
-                reviewCount: "500",
-              },
             },
           }),
         }}

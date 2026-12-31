@@ -16,9 +16,9 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "keywords",
       content:
-        "we buy houses cash Las Vegas, North Las Vegas cash buyers, East Vegas distressed properties, 89031 89032 89110 89142, sell house fast Las Vegas, cash home buyers Nevada, Dr Janet Duffy, Speedy Cash Home Offers",
+        "we buy houses cash Las Vegas, North Las Vegas cash buyers, East Vegas distressed properties, 89031 89032 89110 89142, sell house fast Las Vegas, cash home buyers Nevada, Dr Jan Duffy, Speedy Cash Home Offers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/" },
     {
@@ -210,13 +210,6 @@ export default function Home() {
             url: "https://www.speedycashhomeoffers.com",
             telephone: "(702) 500-1981",
             email: "DrDuffy@SpeedyCashHomeOffers.com",
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.9",
-              reviewCount: "500",
-              bestRating: "5",
-              worstRating: "1",
-            },
             address: {
               "@type": "PostalAddress",
               streetAddress: "2775 Ariel Ocean St",
@@ -251,7 +244,7 @@ export default function Home() {
             serviceType: "Real Estate Investment",
             founder: {
               "@type": "Person",
-              name: "Dr. Janet Duffy",
+              name: "Dr. Jan Duffy",
             },
             sameAs: [
               "https://www.facebook.com/speedycashhomeoffers",
@@ -307,13 +300,6 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white rounded-lg shadow-md p-6 text-center">
-              <div className="text-4xl font-bold text-blue-600 mb-2">4.9</div>
-              <div className="text-gray-600 text-lg mb-2">Star Rating</div>
-              <p className="text-sm text-gray-500">
-                From 500+ happy reviews on BBB, Google, and Yelp
-              </p>
-            </div>
-            <div className="bg-white rounded-lg shadow-md p-6 text-center">
               <div className="text-4xl font-bold text-blue-600 mb-2">Since 2008</div>
               <div className="text-gray-600 text-lg mb-2">Licensed</div>
               <p className="text-sm text-gray-500">We have helped 500+ home sellers</p>
@@ -337,7 +323,7 @@ export default function Home() {
               Why Choose Speedy Cash Home Offers?
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              When you need to sell your house fast in Las Vegas, Dr. Janet Duffy and her team at
+              When you need to sell your house fast in Las Vegas, Dr. Jan Duffy and her team at
               Speedy Cash Home Offers provide the most reliable and efficient solution. We
               specialize in North/East Vegas distressed properties ($300-450K) and offer California
               sellers a bridge to relocate to Vegas. Our cash home buying service eliminates the
@@ -1039,10 +1025,10 @@ export default function Home() {
               </details>
               <details className="border rounded-lg px-6 py-4">
                 <summary className="text-lg font-semibold text-gray-900 cursor-pointer list-none">
-                  <h3 className="inline">What makes Dr. Janet Duffy different?</h3>
+                  <h3 className="inline">What makes Dr. Jan Duffy different?</h3>
                 </summary>
                 <p className="text-gray-600 mt-3">
-                  Dr. Janet Duffy, licensed since 2008 · 35 years in Las Vegas, brings a personal touch to
+                  Dr. Jan Duffy, licensed since 2008 · 35 years in Las Vegas, brings a personal touch to
                   every transaction. As a local Las Vegas expert, she understands market nuances and
                   provides honest, transparent communication throughout the entire process.
                 </p>
@@ -1155,7 +1141,7 @@ export default function Home() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-center mb-12 text-gray-900">
-            Why Trust Dr. Janet Duffy?
+            Why Trust Dr. Jan Duffy?
           </h2>
           <div className="max-w-4xl mx-auto">
             <AuthorBio showFullBio={true} />
@@ -1183,7 +1169,7 @@ export default function Home() {
                 investors.
               </p>
               <p className="text-gray-600 mb-4">
-                Dr. Janet Duffy's experience licensed since 2008 · 35 years in Las Vegas means
+                Dr. Jan Duffy's experience licensed since 2008 · 35 years in Las Vegas means
                 she understands neighborhood trends, property values, and market dynamics specific to
                 these areas. This specialization benefits homeowners by ensuring they receive offers
                 that reflect true market value, not generic estimates that might undervalue their
@@ -1281,7 +1267,7 @@ export default function Home() {
                 Transparent and Fair Process
               </h3>
               <p className="text-gray-600 mb-4">
-                Dr. Janet Duffy believes in complete transparency throughout the cash home buying
+                Dr. Jan Duffy believes in complete transparency throughout the cash home buying
                 process. You'll receive a detailed explanation of how we arrived at our offer,
                 including market analysis, property condition assessment, and any factors that
                 influenced the valuation.
@@ -1307,7 +1293,7 @@ export default function Home() {
           <p className="text-xl mb-8">
             Our streamlined home-selling solution could be exactly what you need. At Speedy Cash
             Home Offers, we've helped 500+ Las Vegas and Southern California homeowners sell
-            their properties quickly and hassle-free. Dr. Janet Duffy and her experienced team are
+            their properties quickly and hassle-free. Dr. Jan Duffy and her experienced team are
             ready to provide you with a fair cash offer for your home, regardless of its condition.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

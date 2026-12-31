@@ -8,14 +8,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Maximize your ROI with Las Vegas real estate investments. Dr. Janet Duffy provides expert guidance on cap rates, cash flow, and market analysis.",
+        "Maximize your ROI with Las Vegas real estate investments. Dr. Jan Duffy provides expert guidance on cap rates, cash flow, and market analysis.",
     },
     {
       name: "keywords",
       content:
         "real estate investment Las Vegas, investment properties, rental properties, real estate ROI, Las Vegas investment opportunities",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/investors" },
     {
@@ -25,7 +25,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Maximize your ROI with Las Vegas real estate investments. Dr. Janet Duffy provides expert guidance on cap rates, cash flow, and market analysis.",
+        "Maximize your ROI with Las Vegas real estate investments. Dr. Jan Duffy provides expert guidance on cap rates, cash flow, and market analysis.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/investors" },
@@ -64,7 +64,7 @@ export default function Investors() {
             "@type": "WebPage",
             name: "Real Estate Investment Opportunities | Speedy Cash Home Offers",
             description:
-              "Maximize your ROI with Las Vegas real estate investments. Dr. Janet Duffy provides expert guidance on cap rates, cash flow, and market analysis.",
+              "Maximize your ROI with Las Vegas real estate investments. Dr. Jan Duffy provides expert guidance on cap rates, cash flow, and market analysis.",
             url: "https://www.speedycashhomeoffers.com/investors",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -86,7 +86,7 @@ export default function Investors() {
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">Maximize Your ROI</h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Build wealth through strategic Las Vegas real estate investments. Dr. Janet Duffy
+              Build wealth through strategic Las Vegas real estate investments. Dr. Jan Duffy
               provides expert market analysis, cap rate optimization, and cash flow strategies.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -99,7 +99,7 @@ export default function Investors() {
               <a
                 href="tel:(702) 500-1981"
                 className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-purple-600 transition-colors text-center"
-                aria-label="Call Dr. Janet Duffy at (702) 500-1981"
+                aria-label="Call Dr. Jan Duffy at (702) 500-1981"
               >
                 Portfolio Review
               </a>
@@ -598,7 +598,7 @@ export default function Investors() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Start Building Wealth?</h2>
           <p className="text-xl mb-8">
-            Join successful investors who trust Dr. Janet Duffy for their Las Vegas real estate
+            Join successful investors who trust Dr. Jan Duffy for their Las Vegas real estate
             investments.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -611,7 +611,7 @@ export default function Investors() {
             <a
               href="tel:(702) 500-1981"
               className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-purple-600 transition-colors text-center"
-              aria-label="Call Dr. Janet Duffy at (702) 500-1981"
+              aria-label="Call Dr. Jan Duffy at (702) 500-1981"
             >
               Schedule Consultation
             </a>

@@ -9,14 +9,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Sell house fast Southern California! Dr. Janet Duffy helps CA sellers relocate to Vegas. Riverside/San Bernardino bridge market. Cash offers, no fees!",
+        "Sell house fast Southern California! Dr. Jan Duffy helps CA sellers relocate to Vegas. Riverside/San Bernardino bridge market. Cash offers, no fees!",
     },
     {
       name: "keywords",
       content:
-        "sell house fast Southern California, California to Las Vegas relocation, Riverside San Bernardino cash buyers, Dr. Janet Duffy California, bridge market California, relocate to Vegas, cash offer Southern California, we buy houses Southern California",
+        "sell house fast Southern California, California to Las Vegas relocation, Riverside San Bernardino cash buyers, Dr. Jan Duffy California, bridge market California, relocate to Vegas, cash offer Southern California, we buy houses Southern California",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -36,7 +36,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Dr. Janet Duffy helps California sellers relocate to Las Vegas with quick cash offers. We specialize in Riverside/San Bernardino areas as a bridge market to help you move to Vegas. Get cash fast for your California home!",
+        "Dr. Jan Duffy helps California sellers relocate to Las Vegas with quick cash offers. We specialize in Riverside/San Bernardino areas as a bridge market to help you move to Vegas. Get cash fast for your California home!",
     },
     {
       property: "og:image",
@@ -55,7 +55,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Dr. Janet Duffy helps California sellers relocate to Las Vegas with quick cash offers. We specialize in Riverside/San Bernardino areas as a bridge market to help you move to Vegas. Get cash fast for your California home!",
+        "Dr. Jan Duffy helps California sellers relocate to Las Vegas with quick cash offers. We specialize in Riverside/San Bernardino areas as a bridge market to help you move to Vegas. Get cash fast for your California home!",
     },
     {
       name: "twitter:image",
@@ -77,22 +77,18 @@ export const loader = async () => {
       postalCode: "89156",
       addressCountry: "US",
     },
-    rating: {
-      ratingValue: "4.9",
-      reviewCount: "500",
-    },
   };
 };
 
 export default function SellMyHouseFastSouthernCalifornia() {
-  const { businessName, phoneNumber, email, address, rating } = useLoaderData<typeof loader>();
+  const { businessName, phoneNumber, email, address } = useLoaderData<typeof loader>();
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: businessName,
     description:
-      "Dr. Janet Duffy has completed 500+ transactions and buys homes in Southern California and we pay cash fast. Find out how much money you can get today!",
+      "Dr. Jan Duffy has completed 500+ transactions and buys homes in Southern California and we pay cash fast. Find out how much money you can get today!",
     url: "https://www.speedycashhomeoffers.com/sell-my-house-fast-southern-california",
     telephone: phoneNumber,
     email: email,
@@ -144,11 +140,6 @@ export default function SellMyHouseFastSouthernCalifornia() {
     ],
     serviceType: "Cash Home Buying",
     priceRange: "$$",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: rating.ratingValue,
-      reviewCount: rating.reviewCount,
-    },
     sameAs: [
       "https://www.facebook.com/speedycashhomeoffers", // Placeholder social links
       "https://twitter.com/speedycashhome",
@@ -172,7 +163,7 @@ export default function SellMyHouseFastSouthernCalifornia() {
             "@type": "WebPage",
             name: "Sell My House Fast Southern California",
             description:
-              "Dr. Janet Duffy helps California sellers relocate to Las Vegas with quick cash offers. We specialize in Riverside/San Bernardino areas as a bridge market to help you move to Vegas!",
+              "Dr. Jan Duffy helps California sellers relocate to Las Vegas with quick cash offers. We specialize in Riverside/San Bernardino areas as a bridge market to help you move to Vegas!",
             url: "https://www.speedycashhomeoffers.com/sell-my-house-fast-southern-california",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -200,7 +191,7 @@ export default function SellMyHouseFastSouthernCalifornia() {
               Sell My House Fast Southern California
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Dr. Janet Duffy helps California sellers relocate to Las Vegas with quick cash offers.
+              Dr. Jan Duffy helps California sellers relocate to Las Vegas with quick cash offers.
               We specialize in Riverside/San Bernardino areas as a bridge market to help you move to
               Vegas!
             </p>
@@ -227,13 +218,6 @@ export default function SellMyHouseFastSouthernCalifornia() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-orange-600 mb-2">4.9</div>
-              <p className="text-gray-600">Star Rating</p>
-              <p className="text-sm text-gray-500">
-                From 500+ happy reviews on BBB, Google, and Yelp
-              </p>
-            </div>
             <div>
               <div className="text-4xl font-bold text-orange-600 mb-2">Since 2008</div>
               <p className="text-gray-600">In Real Estate</p>
@@ -291,7 +275,7 @@ export default function SellMyHouseFastSouthernCalifornia() {
                   California
                 </li>
                 <li>
-                  • <strong>Local Expertise:</strong> Dr. Janet Duffy knows both California and
+                  • <strong>Local Expertise:</strong> Dr. Jan Duffy knows both California and
                   Vegas markets
                 </li>
               </ul>
@@ -722,7 +706,7 @@ export default function SellMyHouseFastSouthernCalifornia() {
             Ready to Sell Your Southern California Home Fast?
           </h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and buys homes in Southern California and we pay cash
+            Dr. Jan Duffy has completed 500+ transactions and buys homes in Southern California and we pay cash
             fast. Find out how much money you can get today!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -8,14 +8,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Has your listing expired? Get a Cash Offer+ with instant cash offer or guaranteed backup offer. No upfront costs. Call Dr. Janet Duffy at (702) 500-1981 today!",
+        "Has your listing expired? Get a Cash Offer+ with instant cash offer or guaranteed backup offer. No upfront costs. Call Dr. Jan Duffy at (702) 500-1981 today!",
     },
     {
       name: "keywords",
       content:
         "expired listing, Cash Offer Plus, backup offer, guaranteed offer, instant cash offer, expired MLS listing, listing expired, sell house fast Las Vegas",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -187,7 +187,7 @@ export default function ExpiredListing() {
               to cash and the potential for full market value.
             </p>
             <p className="text-gray-700 mb-6">
-              This innovative program is part of Dr. Janet Duffy's commitment to finding creative
+              This innovative program is part of Dr. Jan Duffy's commitment to finding creative
               solutions for homeowners in Las Vegas and beyond. Whether you've experienced a listing
               that didn't sell, faced challenges with buyer financing falling through, or simply
               need a more reliable path to closing, Cash Offer+ provides the flexibility, security,
@@ -394,7 +394,7 @@ export default function ExpiredListing() {
             </ul>
             <p className="text-gray-700 mb-6">
               The best way to determine if Cash Offer+ is the right fit for you is to have a
-              conversation with Dr. Janet Duffy. Licensed since 2008 · 35 years in Las Vegas, Dr. Duffy understands the challenges homeowners face and can help you
+              conversation with Dr. Jan Duffy. Licensed since 2008 · 35 years in Las Vegas, Dr. Duffy understands the challenges homeowners face and can help you
               understand how this innovative program can work for your specific situation.
             </p>
 
@@ -409,7 +409,7 @@ export default function ExpiredListing() {
               Step 1: Contact Us for a Consultation
             </h3>
             <p className="text-gray-700 mb-4">
-              Call Dr. Janet Duffy at{" "}
+              Call Dr. Jan Duffy at{" "}
               <a
                 href="tel:(702) 500-1981"
                 className="text-orange-600 hover:text-orange-800 font-semibold underline"
@@ -490,7 +490,7 @@ export default function ExpiredListing() {
             <p className="text-gray-700 mb-8">
               If you have any questions or would like to schedule a call or Zoom meeting to dive
               deeper into the Cash Offer+ program—either for yourself or if you're a real estate
-              agent working with a client—please don't hesitate to reach out. Call Dr. Janet Duffy
+              agent working with a client—please don't hesitate to reach out. Call Dr. Jan Duffy
               today at{" "}
               <a
                 href="tel:(702) 500-1981"

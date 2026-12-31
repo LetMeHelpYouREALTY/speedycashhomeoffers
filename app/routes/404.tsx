@@ -120,7 +120,7 @@ export default function NotFound() {
             <a
               href="mailto:DrDuffy@SpeedyCashHomeOffers.com"
               className="text-blue-600 hover:text-blue-800 font-semibold"
-              aria-label="Email Dr. Janet Duffy at DrDuffy@SpeedyCashHomeOffers.com"
+              aria-label="Email Dr. Jan Duffy at DrDuffy@SpeedyCashHomeOffers.com"
             >
               DrDuffy@SpeedyCashHomeOffers.com
             </a>

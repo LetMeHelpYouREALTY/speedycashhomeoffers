@@ -8,21 +8,21 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Discover your perfect Las Vegas home with Dr. Janet Duffy. Expert guidance, personalized service, and access to exclusive listings.",
+        "Discover your perfect Las Vegas home with Dr. Jan Duffy. Expert guidance, personalized service, and access to exclusive listings.",
     },
     {
       name: "keywords",
       content:
-        "buy house Las Vegas, Las Vegas homes for sale, real estate buyers, home buying Las Vegas, Dr Janet Duffy buyers",
+        "buy house Las Vegas, Las Vegas homes for sale, real estate buyers, home buying Las Vegas, Dr Jan Duffy buyers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/buyers" },
     { property: "og:title", content: "Find Your Dream Home | Speedy Cash Home Offers" },
     {
       property: "og:description",
       content:
-        "Discover your perfect Las Vegas home with Dr. Janet Duffy. Expert guidance, personalized service, and access to exclusive listings.",
+        "Discover your perfect Las Vegas home with Dr. Jan Duffy. Expert guidance, personalized service, and access to exclusive listings.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/buyers" },
@@ -36,7 +36,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Discover your perfect Las Vegas home with Dr. Janet Duffy. Expert guidance and personalized service.",
+        "Discover your perfect Las Vegas home with Dr. Jan Duffy. Expert guidance and personalized service.",
     },
     {
       name: "twitter:image",
@@ -58,7 +58,7 @@ export default function Buyers() {
             "@type": "WebPage",
             name: "Find Your Dream Home | Speedy Cash Home Offers",
             description:
-              "Let Dr. Janet Duffy guide you to your perfect Las Vegas home. Expert market knowledge, personalized service, and exclusive access to the best properties.",
+              "Let Dr. Jan Duffy guide you to your perfect Las Vegas home. Expert market knowledge, personalized service, and exclusive access to the best properties.",
             url: "https://www.speedycashhomeoffers.com/buyers",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -80,7 +80,7 @@ export default function Buyers() {
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">Find Your Dream Home</h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Let Dr. Janet Duffy guide you to your perfect Las Vegas home. Expert market knowledge,
+              Let Dr. Jan Duffy guide you to your perfect Las Vegas home. Expert market knowledge,
               personalized service, and exclusive access to the best properties.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -93,7 +93,7 @@ export default function Buyers() {
               <a
                 href="tel:(702) 500-1981"
                 className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-green-600 transition-colors text-center"
-                aria-label="Call Dr. Janet Duffy at (702) 500-1981"
+                aria-label="Call Dr. Jan Duffy at (702) 500-1981"
               >
                 Get Pre-Approved
               </a>
@@ -255,7 +255,7 @@ export default function Buyers() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-center mb-12 text-gray-900">
-            Why Work With Dr. Janet Duffy?
+            Why Work With Dr. Jan Duffy?
           </h2>
           <div className="grid md:grid-cols-2 gap-8 mb-12">
             <div className="bg-white rounded-lg shadow-lg p-6">
@@ -264,7 +264,7 @@ export default function Buyers() {
               </h3>
               <p className="text-gray-600 mb-4">
                 <a href="/about" className="text-green-600 hover:text-green-800 underline">
-                  Dr. Janet Duffy
+                  Dr. Jan Duffy
                 </a>{" "}
                 has been licensed since 2008, with 35 years in Las Vegas, and brings that experience to every home search. Her deep
                 understanding of{" "}
@@ -354,7 +354,7 @@ export default function Buyers() {
           </h2>
           <div className="max-w-4xl mx-auto">
             <p className="text-lg text-gray-600 mb-8">
-              Buying a home is one of life's biggest decisions, and Dr. Janet Duffy is here to guide
+              Buying a home is one of life's biggest decisions, and Dr. Jan Duffy is here to guide
               you through every step of the process. From initial consultation to closing day and
               beyond, you'll have expert support and personalized service that makes buying a home
               in Las Vegas smooth and stress-free.
@@ -539,7 +539,7 @@ export default function Buyers() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Find Your Dream Home?</h2>
           <p className="text-xl mb-8">
-            Let Dr. Janet Duffy help you navigate the Las Vegas real estate market with confidence.
+            Let Dr. Jan Duffy help you navigate the Las Vegas real estate market with confidence.
             Licensed since 2008 · 35 years in Las Vegas and with a commitment to personalized service, she'll help
             you find the perfect home that meets your needs, fits your budget, and exceeds your
             expectations.
@@ -554,7 +554,7 @@ export default function Buyers() {
             <a
               href="tel:(702) 500-1981"
               className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-green-600 transition-colors text-center"
-              aria-label="Call Dr. Janet Duffy at (702) 500-1981"
+              aria-label="Call Dr. Jan Duffy at (702) 500-1981"
             >
               Schedule Consultation
             </a>

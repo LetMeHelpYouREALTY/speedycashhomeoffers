@@ -23,21 +23,21 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Contact Dr. Janet Duffy for FREE cash offer! We buy houses fast in Las Vegas & Southern California. Call (702) 500-1981 or get quote in 24hrs!",
+        "Contact Dr. Jan Duffy for FREE cash offer! We buy houses fast in Las Vegas & Southern California. Call (702) 500-1981 or get quote in 24hrs!",
     },
     {
       name: "keywords",
       content:
-        "contact Speedy Cash Home Offers, sell house fast Las Vegas, cash offer Las Vegas, Dr Janet Duffy contact, real estate inquiry Las Vegas, sell house Southern California",
+        "contact Speedy Cash Home Offers, sell house fast Las Vegas, cash offer Las Vegas, Dr Jan Duffy contact, real estate inquiry Las Vegas, sell house Southern California",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/contact" },
     { property: "og:title", content: "Contact Us Today | Speedy Cash Home Offers" },
     {
       property: "og:description",
       content:
-        "Contact Dr. Janet Duffy at Speedy Cash Home Offers for a free cash offer. We buy houses fast in Las Vegas and Southern California.",
+        "Contact Dr. Jan Duffy at Speedy Cash Home Offers for a free cash offer. We buy houses fast in Las Vegas and Southern California.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/contact" },
@@ -51,7 +51,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Contact Dr. Janet Duffy at Speedy Cash Home Offers for a free cash offer. We buy houses fast in Las Vegas and Southern California.",
+        "Contact Dr. Jan Duffy at Speedy Cash Home Offers for a free cash offer. We buy houses fast in Las Vegas and Southern California.",
     },
     {
       name: "twitter:image",
@@ -73,7 +73,7 @@ export default function Contact() {
             "@type": "ContactPage",
             name: "Contact Us Today",
             description:
-              "Contact Dr. Janet Duffy at Speedy Cash Home Offers for a free cash offer. We buy houses fast in Las Vegas and Southern California.",
+              "Contact Dr. Jan Duffy at Speedy Cash Home Offers for a free cash offer. We buy houses fast in Las Vegas and Southern California.",
             url: "https://www.speedycashhomeoffers.com/contact",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -125,14 +125,9 @@ export default function Contact() {
                   closes: "16:00",
                 },
               ],
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "4.9",
-                reviewCount: "500",
-              },
               founder: {
                 "@type": "Person",
-                name: "Dr. Janet Duffy",
+                name: "Dr. Jan Duffy",
                 jobTitle: "Founder & CEO",
               },
             },
@@ -146,7 +141,7 @@ export default function Contact() {
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">Contact Us Today</h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+              Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
               days. There is no obligation, so contact us today and we will share some house selling
               tips too!
             </p>
@@ -199,7 +194,7 @@ export default function Contact() {
               At Speedy Cash Home Offers, we understand that selling your home can be one of the
               most important decisions you'll make. Whether you're facing foreclosure, dealing with
               an inherited property, going through a divorce, relocating for work, or simply want to
-              avoid the traditional selling process, we're here to help. Our experienced team, led by Dr. Janet Duffy, has helped 500+ homeowners across Las Vegas and Southern
+              avoid the traditional selling process, we're here to help. Our experienced team, led by Dr. Jan Duffy, has helped 500+ homeowners across Las Vegas and Southern
               California sell their properties quickly and stress-free.
             </p>
           </div>
@@ -593,7 +588,7 @@ export default function Contact() {
                     <a
                       href="mailto:DrDuffy@SpeedyCashHomeOffers.com"
                       className="text-gray-600 hover:text-emerald-600"
-                      aria-label="Email Dr. Janet Duffy at DrDuffy@SpeedyCashHomeOffers.com"
+                      aria-label="Email Dr. Jan Duffy at DrDuffy@SpeedyCashHomeOffers.com"
                     >
                       DrDuffy@SpeedyCashHomeOffers.com
                     </a>
@@ -617,10 +612,6 @@ export default function Contact() {
                   <span className="font-semibold">Closed</span>
                 </div>
               </div>
-              <div className="mt-8">
-                <h4 className="text-lg font-semibold mb-4">4.9 stars</h4>
-                <p className="text-gray-600">Based on 500+ reviews and 200+ Google reviews</p>
-              </div>
             </div>
           </div>
         </div>
@@ -635,7 +626,7 @@ export default function Contact() {
           <div className="max-w-4xl mx-auto">
             <p className="text-lg text-gray-600 mb-8">
               When you contact Speedy Cash Home Offers, you're taking the first step toward a
-              stress-free home sale. Our team, led by Dr. Janet Duffy, has helped 500+
+              stress-free home sale. Our team, led by Dr. Jan Duffy, has helped 500+
               homeowners across Las Vegas and Southern California sell their properties quickly and
               hassle-free. Here's what makes us different and why you should reach out today.
             </p>
@@ -753,7 +744,7 @@ export default function Contact() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Sell Your House Fast?</h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+            Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
             days. There is no obligation, so contact us today! Get your free cash offer and discover
             how easy it can be to sell your home without the traditional hassles.
           </p>

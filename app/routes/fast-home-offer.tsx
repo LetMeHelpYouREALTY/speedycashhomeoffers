@@ -15,7 +15,7 @@ export const meta: Route.MetaFunction = () => {
       content:
         "fast home offer, quick cash offer, fast home buyers, sell house fast, cash offer 24 hours, fast home sale",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",

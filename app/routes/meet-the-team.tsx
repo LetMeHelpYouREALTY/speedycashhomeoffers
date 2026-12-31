@@ -7,14 +7,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Meet the experienced team at Speedy Cash Home Offers, led by Dr. Janet Duffy. Our dedicated professionals are here to help you sell your house fast for cash in Las Vegas and Southern California.",
+        "Meet the experienced team at Speedy Cash Home Offers, led by Dr. Jan Duffy. Our dedicated professionals are here to help you sell your house fast for cash in Las Vegas and Southern California.",
     },
     {
       name: "keywords",
       content:
-        "meet the team, Dr Janet Duffy, real estate team, cash home buyers team, Las Vegas real estate professionals, Southern California home buyers",
+        "meet the team, Dr Jan Duffy, real estate team, cash home buyers team, Las Vegas real estate professionals, Southern California home buyers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -25,7 +25,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Meet the experienced team at Speedy Cash Home Offers, led by Dr. Janet Duffy. Our dedicated professionals are here to help you sell your house fast for cash.",
+        "Meet the experienced team at Speedy Cash Home Offers, led by Dr. Jan Duffy. Our dedicated professionals are here to help you sell your house fast for cash.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/meet-the-team" },
@@ -39,7 +39,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Meet the experienced team at Speedy Cash Home Offers, led by Dr. Janet Duffy. Our dedicated professionals are here to help you sell your house fast for cash.",
+        "Meet the experienced team at Speedy Cash Home Offers, led by Dr. Jan Duffy. Our dedicated professionals are here to help you sell your house fast for cash.",
     },
     {
       name: "twitter:image",
@@ -61,11 +61,11 @@ export default function MeetTheTeam() {
             "@type": "Organization",
             name: "Speedy Cash Home Offers | Homes by Dr. Jan Duffy",
             description:
-              "Las Vegas and Southern California's most trusted home buyers, led by Dr. Janet Duffy",
+              "Las Vegas and Southern California's most trusted home buyers, led by Dr. Jan Duffy",
             url: "https://www.speedycashhomeoffers.com",
             founder: {
               "@type": "Person",
-              name: "Dr. Janet Duffy",
+              name: "Dr. Jan Duffy",
               jobTitle: "Founder & CEO",
               description:
                 "Licensed since 2008 · 35 years in Las Vegas, Dr. Duffy leads our team with expertise and compassion",
@@ -154,7 +154,7 @@ export default function MeetTheTeam() {
               <div className="w-24 h-24 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <span className="text-indigo-600 font-semibold text-2xl">JD</span>
               </div>
-              <h3 className="text-xl font-semibold mb-2">Dr. Janet Duffy</h3>
+              <h3 className="text-xl font-semibold mb-2">Dr. Jan Duffy</h3>
               <p className="text-indigo-600 font-medium mb-2">Founder & CEO</p>
               <p className="text-gray-600 text-sm">
                 Licensed since 2008 · 35 years in Las Vegas, Dr. Duffy leads our team with
@@ -522,7 +522,7 @@ export default function MeetTheTeam() {
                 Ethical Business Practices
               </h3>
               <p className="text-gray-600 mb-4">
-                Dr. Janet Duffy has built Speedy Cash Home Offers on a foundation of ethical
+                Dr. Jan Duffy has built Speedy Cash Home Offers on a foundation of ethical
                 business practices, transparency, and integrity. Our A+ Better Business Bureau
                 rating reflects our commitment to these values and our track record of treating
                 homeowners fairly and respectfully.
@@ -612,7 +612,7 @@ export default function MeetTheTeam() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Work With Our Expert Team?</h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+            Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
             days. Our experienced team is ready to provide you with exceptional service and a fair
             cash offer for your property. There is no obligation, so contact us today!
           </p>

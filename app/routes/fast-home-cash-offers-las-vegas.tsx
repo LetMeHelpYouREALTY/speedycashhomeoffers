@@ -15,7 +15,7 @@ export const meta: Route.MetaFunction = () => {
       content:
         "fast home cash offers las vegas, cash buyers Las Vegas, sell house fast Las Vegas, cash offers Las Vegas, Las Vegas cash home buyers, North Las Vegas cash offers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -105,11 +105,6 @@ export default function FastHomeCashOffersLasVegas() {
                     name: "Nevada",
                   },
                 },
-                aggregateRating: {
-                  "@type": "AggregateRating",
-                  ratingValue: "4.9",
-                  reviewCount: "500",
-                },
               },
               areaServed: {
                 "@type": "City",
@@ -151,11 +146,6 @@ export default function FastHomeCashOffersLasVegas() {
                   "@type": "State",
                   name: "Nevada",
                 },
-              },
-              aggregateRating: {
-                "@type": "AggregateRating",
-                ratingValue: "4.9",
-                reviewCount: "500",
               },
               priceRange: "$$",
             },
@@ -264,7 +254,7 @@ export default function FastHomeCashOffersLasVegas() {
               knowledge of the Las Vegas market allows us to provide accurate, competitive fast home
               cash offers Las Vegas for properties throughout the area. Learn more about{" "}
               <a href="/about" className="text-purple-600 hover:text-purple-800 underline">
-                Dr. Janet Duffy's expertise
+                Dr. Jan Duffy's expertise
               </a>
               .
             </p>

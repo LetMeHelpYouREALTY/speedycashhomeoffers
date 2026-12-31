@@ -8,14 +8,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Learn about the history of Speedy Cash Home Offers, founded by Dr. Janet Duffy in 2015. Discover our journey from startup to Las Vegas's most trusted cash home buyers.",
+        "Learn about the history of Speedy Cash Home Offers, founded by Dr. Jan Duffy in 2015. Discover our journey from startup to Las Vegas's most trusted cash home buyers.",
     },
     {
       name: "keywords",
       content:
-        "Speedy Cash Home Offers history, company story, Dr Janet Duffy founded, Las Vegas cash home buyers history",
+        "Speedy Cash Home Offers history, company story, Dr Jan Duffy founded, Las Vegas cash home buyers history",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -26,7 +26,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Learn about the history of Speedy Cash Home Offers, founded by Dr. Janet Duffy in 2015. Discover our journey from startup to Las Vegas's most trusted cash home buyers.",
+        "Learn about the history of Speedy Cash Home Offers, founded by Dr. Jan Duffy in 2015. Discover our journey from startup to Las Vegas's most trusted cash home buyers.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/company-history" },
@@ -40,7 +40,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Learn about the history of Speedy Cash Home Offers, founded by Dr. Janet Duffy in 2015.",
+        "Learn about the history of Speedy Cash Home Offers, founded by Dr. Jan Duffy in 2015.",
     },
     {
       name: "twitter:image",
@@ -62,7 +62,7 @@ export default function CompanyHistory() {
             "@context": "https://schema.org",
             "@type": "AboutPage",
             name: "Company History",
-            description: "History of Speedy Cash Home Offers, founded by Dr. Janet Duffy in 2015",
+            description: "History of Speedy Cash Home Offers, founded by Dr. Jan Duffy in 2015",
             url: "https://www.speedycashhomeoffers.com/company-history",
             mainEntity: {
               "@id": "https://www.speedycashhomeoffers.com/#organization",
@@ -118,7 +118,7 @@ export default function CompanyHistory() {
                       <h3 className="text-2xl font-bold text-gray-900">The Beginning</h3>
                     </div>
                     <p className="text-gray-700 mb-4">
-                      Dr. Janet Duffy founded Speedy Cash Home Offers with a simple mission: to help
+                      Dr. Jan Duffy founded Speedy Cash Home Offers with a simple mission: to help
                       Las Vegas homeowners sell their properties quickly and fairly, without the
                       stress and delays of traditional real estate transactions.
                     </p>
@@ -220,8 +220,8 @@ export default function CompanyHistory() {
                       <h3 className="text-2xl font-bold text-gray-900">Industry Recognition</h3>
                     </div>
                     <p className="text-gray-700 mb-4">
-                      Speedy Cash Home Offers earned an A+ rating from the Better Business Bureau
-                      and maintained a 4.9/5 star rating across review platforms, reflecting our
+                      Speedy Cash Home Offers earned an A+ rating from the Better Business Bureau,
+                      reflecting our
                       commitment to customer satisfaction.
                     </p>
                     <p className="text-gray-700">
@@ -305,8 +305,7 @@ export default function CompanyHistory() {
               <p className="text-gray-600 mb-4">
                 Our commitment to excellence has earned us an A+ rating from the Better Business
                 Bureau, reflecting our dedication to ethical business practices and customer
-                satisfaction. We maintain a 4.9/5 star rating across review platforms, with over
-                500 positive reviews from satisfied homeowners who have sold their properties to us.
+                satisfaction.
               </p>
               <p className="text-gray-600 mb-4">
                 These ratings and reviews reflect not just our service quality, but also our
@@ -356,7 +355,7 @@ export default function CompanyHistory() {
                 Building Trust Through Transparency
               </h3>
               <p className="text-gray-600">
-                From the beginning, Dr. Janet Duffy established transparency as a core value. This
+                From the beginning, Dr. Jan Duffy established transparency as a core value. This
                 commitment to honesty, fairness, and clear communication has been a key factor in
                 our growth and success. Homeowners trust us because they know we'll be upfront
                 about our offers, processes, and timelines. This trust has led to repeat business,

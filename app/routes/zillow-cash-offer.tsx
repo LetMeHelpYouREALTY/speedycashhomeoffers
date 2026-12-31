@@ -15,7 +15,7 @@ export const meta: Route.MetaFunction = () => {
       content:
         "zillow cash offer, zillow offers, zillow vs cash buyers, zillow fees, alternative to zillow, cash home buyers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",

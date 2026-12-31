@@ -8,14 +8,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Read real fast home cash offers reviews from satisfied customers. See why homeowners choose Speedy Cash Home Offers for fast, fair cash offers. 4.9★ rating from 500+ reviews!",
+        "Read real fast home cash offers reviews from satisfied customers. See why homeowners choose Speedy Cash Home Offers for fast, fair cash offers.",
     },
     {
       name: "keywords",
       content:
         "fast home cash offers reviews, cash home buyers reviews, customer reviews, testimonials, fast cash offers reviews, real estate reviews",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -26,7 +26,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Read real fast home cash offers reviews from satisfied customers. 4.9★ rating from 500+ reviews!",
+        "Read real fast home cash offers reviews from satisfied customers.",
     },
     { property: "og:type", content: "website" },
     {
@@ -42,7 +42,7 @@ export const meta: Route.MetaFunction = () => {
     { name: "twitter:title", content: "Fast Home Cash Offers Reviews | Real Customer Reviews" },
     {
       name: "twitter:description",
-      content: "Read real fast home cash offers reviews. 4.9★ rating from 500+ reviews!",
+      content: "Read real fast home cash offers reviews.",
     },
     {
       name: "twitter:image",
@@ -77,13 +77,6 @@ export default function FastHomeCashOffersReviews() {
               "@type": "Service",
               name: "Cash Home Buying Service",
             },
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.9",
-              reviewCount: "500",
-              bestRating: "5",
-              worstRating: "1",
-            },
           }),
         }}
       />
@@ -97,14 +90,8 @@ export default function FastHomeCashOffersReviews() {
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
               Read authentic fast home cash offers reviews from homeowners who sold their properties
-              with Speedy Cash Home Offers. See why we maintain a 4.9-star rating from 500+
-              satisfied customers.
+              with Speedy Cash Home Offers.
             </p>
-            <div className="flex items-center justify-center gap-4 text-lg">
-              <span className="text-yellow-300 text-3xl">★★★★★</span>
-              <span className="text-2xl font-bold">4.9/5</span>
-              <span className="text-indigo-200">from 500+ reviews</span>
-            </div>
           </div>
         </div>
       </section>
@@ -124,8 +111,7 @@ export default function FastHomeCashOffersReviews() {
               understand the experience, the process, and the results you can anticipate.
             </p>
             <p className="text-gray-700 mb-6">
-              At Speedy Cash Home Offers, we're proud of our fast home cash offers reviews. With a
-              4.9-star rating from over 500 satisfied customers, our reviews consistently highlight
+              At Speedy Cash Home Offers, we're proud of our fast home cash offers reviews. Our reviews consistently highlight
               our commitment to fair offers, transparent processes, and exceptional customer
               service. These fast home cash offers reviews reflect real experiences from real
               homeowners who trusted us with one of their most important financial decisions. Read
@@ -377,7 +363,7 @@ export default function FastHomeCashOffersReviews() {
               Why Our Fast Home Cash Offers Reviews Stand Out
             </h2>
             <p className="text-gray-700 mb-6">
-              With a 4.9-star rating from over 500 customers, our fast home cash offers reviews
+              Our fast home cash offers reviews
               demonstrate our commitment to excellence. These fast home cash offers reviews reflect
               real experiences from homeowners who trusted us with their property sales, and we're
               proud of the positive feedback we consistently receive.
@@ -393,7 +379,7 @@ export default function FastHomeCashOffersReviews() {
               consistency indicates that we maintain high standards across all transactions.
             </p>
             <p className="text-gray-700 mb-4">
-              Our fast home cash offers reviews consistently mention our founder, Dr. Janet Duffy,
+              Our fast home cash offers reviews consistently mention our founder, Dr. Jan Duffy,
               and her team's professionalism and expertise. These fast home cash offers reviews
               reflect the personal attention and care we provide to every customer, regardless of
               their situation or property type.
@@ -438,7 +424,7 @@ export default function FastHomeCashOffersReviews() {
               After reading our fast home cash offers reviews, we hope you'll see why so many
               homeowners choose Speedy Cash Home Offers. Our commitment to speed, fairness,
               transparency, and excellent service has earned us consistently positive fast home cash
-              offers reviews and a 4.9-star rating from over 500 satisfied customers.
+              offers reviews.
             </p>
             <p className="text-gray-700 mb-6">
               We're ready to provide you with the same excellent experience that our fast home cash

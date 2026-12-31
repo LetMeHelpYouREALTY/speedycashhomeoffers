@@ -15,7 +15,7 @@ export const meta: Route.MetaFunction = () => {
       content:
         "opendoor cash offer, opendoor vs cash buyers, opendoor fees, opendoor reviews, alternative to opendoor, cash home buyers",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",

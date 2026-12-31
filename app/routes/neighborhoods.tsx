@@ -7,14 +7,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Discover Las Vegas neighborhoods with Dr. Janet Duffy. Explore lifestyle amenities, schools, and community features in Henderson, Summerlin, and more.",
+        "Discover Las Vegas neighborhoods with Dr. Jan Duffy. Explore lifestyle amenities, schools, and community features in Henderson, Summerlin, and more.",
     },
     {
       name: "keywords",
       content:
         "Las Vegas neighborhoods, Henderson, Summerlin, Las Vegas real estate, neighborhood guide, Las Vegas communities",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -25,7 +25,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Discover Las Vegas neighborhoods with Dr. Janet Duffy. Explore lifestyle amenities, schools, and community features in Henderson, Summerlin, and more.",
+        "Discover Las Vegas neighborhoods with Dr. Jan Duffy. Explore lifestyle amenities, schools, and community features in Henderson, Summerlin, and more.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/neighborhoods" },
@@ -39,7 +39,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Discover Las Vegas neighborhoods with Dr. Janet Duffy. Explore lifestyle amenities, schools, and community features.",
+        "Discover Las Vegas neighborhoods with Dr. Jan Duffy. Explore lifestyle amenities, schools, and community features.",
     },
     {
       name: "twitter:image",
@@ -61,7 +61,7 @@ export default function Neighborhoods() {
             "@type": "WebPage",
             name: "Las Vegas Neighborhoods | Speedy Cash Home Offers",
             description:
-              "Discover Las Vegas neighborhoods with Dr. Janet Duffy. Explore lifestyle amenities, schools, and community features in Henderson, Summerlin, and more.",
+              "Discover Las Vegas neighborhoods with Dr. Jan Duffy. Explore lifestyle amenities, schools, and community features in Henderson, Summerlin, and more.",
             url: "https://www.speedycashhomeoffers.com/neighborhoods",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -87,7 +87,7 @@ export default function Neighborhoods() {
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
               Explore the best neighborhoods in Las Vegas with{" "}
               <a href="/about" className="text-orange-200 hover:text-white underline">
-                Dr. Janet Duffy
+                Dr. Jan Duffy
               </a>
               . Find the perfect community that matches your lifestyle and budget. Whether you're{" "}
               <a href="/buyers" className="text-orange-200 hover:text-white underline">
@@ -109,7 +109,7 @@ export default function Neighborhoods() {
               <a
                 href="tel:(702) 500-1981"
                 className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-orange-600 transition-colors text-center"
-                aria-label="Call Dr. Janet Duffy at (702) 500-1981"
+                aria-label="Call Dr. Jan Duffy at (702) 500-1981"
               >
                 Schedule Tour
               </a>
@@ -524,7 +524,7 @@ export default function Neighborhoods() {
           <div className="max-w-4xl mx-auto">
             <p className="text-lg text-gray-600 mb-8">
               Choosing the right neighborhood is just as important as choosing the right home. Dr.
-              Janet Duffy's experience licensed since 2008 · 35 years in Las Vegas means she understands the
+              Jan Duffy's experience licensed since 2008 · 35 years in Las Vegas means she understands the
               nuances of each area and can help you find the neighborhood that best matches your
               lifestyle, budget, and long-term goals.
             </p>
@@ -598,7 +598,7 @@ export default function Neighborhoods() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Find Your Perfect Neighborhood?</h2>
           <p className="text-xl mb-8">
-            Let Dr. Janet Duffy help you discover the Las Vegas neighborhood that's right for you.
+            Let Dr. Jan Duffy help you discover the Las Vegas neighborhood that's right for you.
             With her extensive knowledge of local communities, market trends, and neighborhood
             characteristics, she'll guide you to the area that best matches your lifestyle, budget,
             and long-term goals.
@@ -613,7 +613,7 @@ export default function Neighborhoods() {
             <a
               href="tel:(702) 500-1981"
               className="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white hover:text-orange-600 transition-colors text-center"
-              aria-label="Call Dr. Janet Duffy at (702) 500-1981"
+              aria-label="Call Dr. Jan Duffy at (702) 500-1981"
             >
               Get Market Report
             </a>

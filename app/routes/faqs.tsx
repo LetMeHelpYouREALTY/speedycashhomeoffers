@@ -8,21 +8,21 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Get answers to common questions about selling your house fast for cash in Las Vegas and Southern California. Dr. Janet Duffy and her team are here to help you understand our process.",
+        "Get answers to common questions about selling your house fast for cash in Las Vegas and Southern California. Dr. Jan Duffy and her team are here to help you understand our process.",
     },
     {
       name: "keywords",
       content:
-        "FAQ, frequently asked questions, sell house fast Las Vegas, cash home buyers questions, Dr Janet Duffy FAQ, real estate questions",
+        "FAQ, frequently asked questions, sell house fast Las Vegas, cash home buyers questions, Dr Jan Duffy FAQ, real estate questions",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     { tagName: "link", rel: "canonical", href: "https://www.speedycashhomeoffers.com/faqs" },
     { property: "og:title", content: "Frequently Asked Questions | Speedy Cash Home Offers" },
     {
       property: "og:description",
       content:
-        "Get answers to common questions about selling your house fast for cash. Dr. Janet Duffy and her team are here to help you understand our process.",
+        "Get answers to common questions about selling your house fast for cash. Dr. Jan Duffy and her team are here to help you understand our process.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/faqs" },
@@ -36,7 +36,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Get answers to common questions about selling your house fast for cash. Dr. Janet Duffy and her team are here to help you understand our process.",
+        "Get answers to common questions about selling your house fast for cash. Dr. Jan Duffy and her team are here to help you understand our process.",
     },
     {
       name: "twitter:image",
@@ -58,7 +58,7 @@ export default function FAQs() {
             "@type": "WebPage",
             name: "Frequently Asked Questions | Speedy Cash Home Offers",
             description:
-              "Get answers to common questions about selling your house fast for cash in Las Vegas and Southern California. Dr. Janet Duffy and her team are here to help you understand our process.",
+              "Get answers to common questions about selling your house fast for cash in Las Vegas and Southern California. Dr. Jan Duffy and her team are here to help you understand our process.",
             url: "https://www.speedycashhomeoffers.com/faqs",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -167,7 +167,7 @@ export default function FAQs() {
               We're Here To Answer Your Questions
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+              Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
               days. There is no obligation, so contact us today!
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -569,7 +569,7 @@ export default function FAQs() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Get Started?</h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+            Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
             days. Our team is ready to answer all your questions and provide you with a fair cash
             offer for your property. There is no obligation, so contact us today!
           </p>

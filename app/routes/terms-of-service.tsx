@@ -378,7 +378,7 @@ export default function TermsOfService() {
               All content on our website, including text, graphics, logos, images, and software, is
               the property of Speedy Cash Home Offers or its content suppliers and is protected by
               copyright, trademark, and other intellectual property laws. This includes all
-              materials created by Dr. Janet Duffy and our team, including articles, blog posts,
+              materials created by Dr. Jan Duffy and our team, including articles, blog posts,
               market insights, and educational content.
             </p>
             <h3 className="text-xl font-semibold text-gray-900 mb-3">

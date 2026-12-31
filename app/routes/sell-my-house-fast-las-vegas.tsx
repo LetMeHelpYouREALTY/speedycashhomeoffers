@@ -9,14 +9,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Sell house fast Las Vegas! Dr. Janet Duffy pays cash for North/East Vegas homes (89031, 89032, 89110, 89142). $300-450K range. No fees, 24hr offer!",
+        "Sell house fast Las Vegas! Dr. Jan Duffy pays cash for North/East Vegas homes (89031, 89032, 89110, 89142). $300-450K range. No fees, 24hr offer!",
     },
     {
       name: "keywords",
       content:
-        "sell house fast Las Vegas, North Las Vegas cash buyers, East Vegas distressed properties, 89031 89032 89110 89142, cash home buyers Las Vegas, Dr. Janet Duffy Las Vegas, sell house as is Las Vegas, cash offer Las Vegas Nevada, we buy houses Las Vegas, $300-450K homes Las Vegas",
+        "sell house fast Las Vegas, North Las Vegas cash buyers, East Vegas distressed properties, 89031 89032 89110 89142, cash home buyers Las Vegas, Dr. Jan Duffy Las Vegas, sell house as is Las Vegas, cash offer Las Vegas Nevada, we buy houses Las Vegas, $300-450K homes Las Vegas",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -33,7 +33,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Dr. Janet Duffy specializes in North/East Las Vegas distressed properties (89031, 89032, 89110, 89142). We pay cash fast for $300-450K homes. Find out how much money you can get today!",
+        "Dr. Jan Duffy specializes in North/East Las Vegas distressed properties (89031, 89032, 89110, 89142). We pay cash fast for $300-450K homes. Find out how much money you can get today!",
     },
     {
       property: "og:image",
@@ -52,7 +52,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "twitter:description",
       content:
-        "Dr. Janet Duffy specializes in North/East Las Vegas distressed properties (89031, 89032, 89110, 89142). We pay cash fast for $300-450K homes. Find out how much money you can get today!",
+        "Dr. Jan Duffy specializes in North/East Las Vegas distressed properties (89031, 89032, 89110, 89142). We pay cash fast for $300-450K homes. Find out how much money you can get today!",
     },
     {
       property: "twitter:image",
@@ -73,22 +73,18 @@ export const loader = async () => {
       postalCode: "89156",
       addressCountry: "US",
     },
-    rating: {
-      ratingValue: "4.9",
-      reviewCount: "500",
-    },
   };
 };
 
 export default function SellMyHouseFastLasVegas() {
-  const { businessName, phoneNumber, email, address, rating } = useLoaderData<typeof loader>();
+  const { businessName, phoneNumber, email, address } = useLoaderData<typeof loader>();
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: businessName,
     description:
-      "Dr. Janet Duffy has completed 500+ transactions and buys homes in Las Vegas Nevada and we pay cash fast. Find out how much money you can get today!",
+      "Dr. Jan Duffy has completed 500+ transactions and buys homes in Las Vegas Nevada and we pay cash fast. Find out how much money you can get today!",
     url: "https://www.speedycashhomeoffers.com/sell-my-house-fast-las-vegas",
     telephone: phoneNumber,
     email: email,
@@ -110,11 +106,6 @@ export default function SellMyHouseFastLasVegas() {
     },
     serviceType: "Cash Home Buying",
     priceRange: "$$",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: rating.ratingValue,
-      reviewCount: rating.reviewCount,
-    },
     sameAs: [
       "https://www.facebook.com/speedycashhomeoffers", // Placeholder social links
       "https://twitter.com/speedycashhome",
@@ -134,7 +125,7 @@ export default function SellMyHouseFastLasVegas() {
             "@type": "WebPage",
             name: "Sell My House Fast Las Vegas | Speedy Cash Home Offers",
             description:
-              "Sell house fast Las Vegas! Dr. Janet Duffy pays cash for North/East Vegas homes (89031, 89032, 89110, 89142). $300-450K range. No fees, 24hr offer!",
+              "Sell house fast Las Vegas! Dr. Jan Duffy pays cash for North/East Vegas homes (89031, 89032, 89110, 89142). $300-450K range. No fees, 24hr offer!",
             url: "https://www.speedycashhomeoffers.com/sell-my-house-fast-las-vegas",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -168,7 +159,7 @@ export default function SellMyHouseFastLasVegas() {
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">Sell My House Fast Las Vegas</h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Dr. Janet Duffy specializes in North/East Las Vegas distressed properties (89031,
+              Dr. Jan Duffy specializes in North/East Las Vegas distressed properties (89031,
               89032, 89110, 89142). We pay cash fast for $300-450K homes. Find out how much money
               you can get today!
             </p>
@@ -195,13 +186,6 @@ export default function SellMyHouseFastLasVegas() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-yellow-600 mb-2">4.9</div>
-              <p className="text-gray-600">Star Rating</p>
-              <p className="text-sm text-gray-500">
-                From 500+ happy reviews on BBB, Google, and Yelp
-              </p>
-            </div>
             <div>
               <div className="text-4xl font-bold text-yellow-600 mb-2">Since 2008</div>
               <p className="text-gray-600">In Real Estate</p>
@@ -376,7 +360,7 @@ export default function SellMyHouseFastLasVegas() {
               Las Vegas Neighborhoods We Serve
             </h2>
             <p className="text-lg text-gray-600 max-w-4xl mx-auto">
-              Dr. Janet Duffy specializes in North Las Vegas and East Las Vegas neighborhoods where
+              Dr. Jan Duffy specializes in North Las Vegas and East Las Vegas neighborhoods where
               distressed property inventory is highest and investment opportunities are most
               abundant. Our local expertise in these areas allows us to provide the most accurate
               valuations and fastest closings.
@@ -498,7 +482,7 @@ export default function SellMyHouseFastLasVegas() {
             </div>
             <div className="mt-6 p-4 bg-white rounded-lg">
               <p className="text-gray-700 text-center">
-                <strong>Why We Excel:</strong> Dr. Janet Duffy's experience licensed since 2008 · 35 years in Las Vegas means we understand these common issues and can provide fair valuations
+                <strong>Why We Excel:</strong> Dr. Jan Duffy's experience licensed since 2008 · 35 years in Las Vegas means we understand these common issues and can provide fair valuations
                 that account for repair costs while still offering competitive cash offers.
               </p>
             </div>
@@ -566,7 +550,7 @@ export default function SellMyHouseFastLasVegas() {
                 After extensive market analysis, these four ZIP codes represent Las Vegas's best
                 opportunities for cash home buyers. They offer the highest concentration of
                 distressed properties, manageable competition, and excellent margins in our target
-                $300-450K price range. Dr. Janet Duffy has established a strong presence in these
+                $300-450K price range. Dr. Jan Duffy has established a strong presence in these
                 areas, making us the trusted choice for homeowners looking to sell fast.
               </p>
             </div>
@@ -933,7 +917,7 @@ export default function SellMyHouseFastLasVegas() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Sell Your Las Vegas Home Fast?</h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and buys homes in Las Vegas Nevada and we pay cash
+            Dr. Jan Duffy has completed 500+ transactions and buys homes in Las Vegas Nevada and we pay cash
             fast. Find out how much money you can get today!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -60,7 +60,7 @@ export default function Footer() {
                 <a
                   href="mailto:DrDuffy@SpeedyCashHomeOffers.com"
                   className="text-blue-400 hover:text-blue-300 ml-1"
-                  aria-label="Email Dr. Janet Duffy at DrDuffy@SpeedyCashHomeOffers.com"
+                  aria-label="Email Dr. Jan Duffy at DrDuffy@SpeedyCashHomeOffers.com"
                 >
                   DrDuffy@SpeedyCashHomeOffers.com
                 </a>
@@ -183,10 +183,6 @@ export default function Footer() {
                 A+
               </span>
               <span>Better Business Bureau</span>
-            </div>
-            <div className="flex items-center">
-              <span className="text-yellow-400 mr-1">★★★★★</span>
-              <span>4.9/5 Rating</span>
             </div>
             <div className="flex items-center">
               <span className="bg-green-500 text-white px-2 py-1 rounded text-xs font-bold mr-2">

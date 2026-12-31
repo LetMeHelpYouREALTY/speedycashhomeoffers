@@ -8,14 +8,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "4.9★ rating from 500+ happy customers! Read real testimonials from Las Vegas homeowners who sold fast with Dr. Janet Duffy. See success stories!",
+        "Read real testimonials from Las Vegas homeowners who sold fast with Dr. Jan Duffy. See success stories!",
     },
     {
       name: "keywords",
       content:
-        "customer reviews, testimonials, sell house fast Las Vegas, cash home buyers reviews, Dr Janet Duffy reviews, Speedy Cash Home Offers testimonials",
+        "customer reviews, testimonials, sell house fast Las Vegas, cash home buyers reviews, Dr Jan Duffy reviews, Speedy Cash Home Offers testimonials",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -29,7 +29,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Read real customer reviews and testimonials from homeowners who sold their houses fast with Dr. Janet Duffy. 4.9 star rating from 500+ happy customers.",
+        "Read real customer reviews and testimonials from homeowners who sold their houses fast with Dr. Jan Duffy.",
     },
     { property: "og:type", content: "website" },
     { property: "og:url", content: "https://www.speedycashhomeoffers.com/testimonials" },
@@ -46,7 +46,7 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "twitter:description",
       content:
-        "Read real customer reviews and testimonials from homeowners who sold their houses fast with Dr. Janet Duffy. 4.9 star rating from 500+ happy customers.",
+        "Read real customer reviews and testimonials from homeowners who sold their houses fast with Dr. Jan Duffy.",
     },
     {
       name: "twitter:image",
@@ -68,7 +68,7 @@ export default function Testimonials() {
             "@type": "WebPage",
             name: "Customer Reviews & Testimonials | Speedy Cash Home Offers",
             description:
-              "Read authentic customer reviews and testimonials from homeowners who sold their houses fast to Speedy Cash Home Offers. See why we have a 4.9-star rating.",
+              "Read authentic customer reviews and testimonials from homeowners who sold their houses fast to Speedy Cash Home Offers.",
             url: "https://www.speedycashhomeoffers.com/testimonials",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -92,13 +92,6 @@ export default function Testimonials() {
             "@context": "https://schema.org",
             "@type": "Organization",
             name: "Speedy Cash Home Offers",
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.9",
-              reviewCount: "500",
-              bestRating: "5",
-              worstRating: "1",
-            },
             review: [
               {
                 "@type": "Review",
@@ -188,7 +181,7 @@ export default function Testimonials() {
               Customer Reviews and Testimonials
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+              Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
               days. There is no obligation, so contact us today!
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -217,13 +210,6 @@ export default function Testimonials() {
             Our Customer Satisfaction Metrics
           </h2>
           <div className="grid md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-purple-600 mb-2">4.9</div>
-              <p className="text-gray-600">Star Rating</p>
-              <p className="text-sm text-gray-500">
-                From 500+ happy reviews on BBB, Google, and Yelp
-              </p>
-            </div>
             <div>
               <div className="text-4xl font-bold text-purple-600 mb-2">Since 2008</div>
               <p className="text-gray-600">In Real Estate</p>
@@ -534,7 +520,7 @@ export default function Testimonials() {
               </div>
               <h3 className="text-xl font-semibold mb-2">Google Reviews</h3>
               <p className="text-gray-600">
-                4.9 stars from verified Google customers across multiple markets
+                Verified Google customers across multiple markets
               </p>
             </div>
             <div className="bg-white rounded-lg shadow-lg p-6 text-center">
@@ -738,7 +724,7 @@ export default function Testimonials() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Join Our Satisfied Customers?</h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and we can buy yours in just a few
+            Dr. Jan Duffy has completed 500+ transactions and we can buy yours in just a few
             days. There is no obligation, so contact us today! Experience the same exceptional
             service that has earned us hundreds of 5-star reviews from homeowners across Las Vegas
             and Southern California.

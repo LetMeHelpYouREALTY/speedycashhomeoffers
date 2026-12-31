@@ -9,14 +9,14 @@ export const meta: Route.MetaFunction = () => {
     {
       name: "description",
       content:
-        "Sell house fast San Diego! Dr. Janet Duffy pays cash for homes in San Diego, Chula Vista, Oceanside. No fees, no repairs, fast closing. Get offer today!",
+        "Sell house fast San Diego! Dr. Jan Duffy pays cash for homes in San Diego, Chula Vista, Oceanside. No fees, no repairs, fast closing. Get offer today!",
     },
     {
       name: "keywords",
       content:
-        "sell house fast San Diego, cash home buyers San Diego, Dr. Janet Duffy San Diego, sell house as is San Diego, cash offer San Diego California, we buy houses San Diego",
+        "sell house fast San Diego, cash home buyers San Diego, Dr. Jan Duffy San Diego, sell house as is San Diego, cash offer San Diego California, we buy houses San Diego",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
@@ -33,7 +33,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "og:description",
       content:
-        "Dr. Janet Duffy has completed 500+ transactions and buys homes in San Diego California and we pay cash fast. Find out how much money you can get today!",
+        "Dr. Jan Duffy has completed 500+ transactions and buys homes in San Diego California and we pay cash fast. Find out how much money you can get today!",
     },
     {
       property: "og:image",
@@ -52,7 +52,7 @@ export const meta: Route.MetaFunction = () => {
     {
       property: "twitter:description",
       content:
-        "Dr. Janet Duffy has completed 500+ transactions and buys homes in San Diego California and we pay cash fast. Find out how much money you can get today!",
+        "Dr. Jan Duffy has completed 500+ transactions and buys homes in San Diego California and we pay cash fast. Find out how much money you can get today!",
     },
     {
       property: "twitter:image",
@@ -73,22 +73,18 @@ export const loader = async () => {
       postalCode: "89156",
       addressCountry: "US",
     },
-    rating: {
-      ratingValue: "4.9",
-      reviewCount: "500",
-    },
   };
 };
 
 export default function SellMyHouseFastSanDiego() {
-  const { businessName, phoneNumber, email, address, rating } = useLoaderData<typeof loader>();
+  const { businessName, phoneNumber, email, address } = useLoaderData<typeof loader>();
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: businessName,
     description:
-      "Dr. Janet Duffy has completed 500+ transactions and buys homes in San Diego California and we pay cash fast. Find out how much money you can get today!",
+      "Dr. Jan Duffy has completed 500+ transactions and buys homes in San Diego California and we pay cash fast. Find out how much money you can get today!",
     url: "https://www.speedycashhomeoffers.com/sell-my-house-fast-san-diego",
     telephone: phoneNumber,
     email: email,
@@ -110,11 +106,6 @@ export default function SellMyHouseFastSanDiego() {
     },
     serviceType: "Cash Home Buying",
     priceRange: "$$",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: rating.ratingValue,
-      reviewCount: rating.reviewCount,
-    },
     sameAs: [
       "https://www.facebook.com/speedycashhomeoffers", // Placeholder social links
       "https://twitter.com/speedycashhome",
@@ -134,7 +125,7 @@ export default function SellMyHouseFastSanDiego() {
             "@type": "WebPage",
             name: "Sell My House Fast San Diego | Speedy Cash Home Offers",
             description:
-              "Sell house fast San Diego! Dr. Janet Duffy pays cash for homes in San Diego, Chula Vista, Oceanside. No fees, no repairs, fast closing. Get offer today!",
+              "Sell house fast San Diego! Dr. Jan Duffy pays cash for homes in San Diego, Chula Vista, Oceanside. No fees, no repairs, fast closing. Get offer today!",
             url: "https://www.speedycashhomeoffers.com/sell-my-house-fast-san-diego",
             datePublished: "2024-01-15",
             dateModified: "2025-01-17",
@@ -168,7 +159,7 @@ export default function SellMyHouseFastSanDiego() {
           <div className="text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6">Sell My House Fast San Diego</h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
-              Dr. Janet Duffy has completed 500+ transactions and buys homes in San Diego California and we pay
+              Dr. Jan Duffy has completed 500+ transactions and buys homes in San Diego California and we pay
               cash fast. Find out how much money you can get today!
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -194,13 +185,6 @@ export default function SellMyHouseFastSanDiego() {
       <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8 text-center">
-            <div>
-              <div className="text-4xl font-bold text-green-600 mb-2">4.9</div>
-              <p className="text-gray-600">Star Rating</p>
-              <p className="text-sm text-gray-500">
-                From 500+ happy reviews on BBB, Google, and Yelp
-              </p>
-            </div>
             <div>
               <div className="text-4xl font-bold text-green-600 mb-2">Since 2008</div>
               <p className="text-gray-600">In Real Estate</p>
@@ -574,7 +558,7 @@ export default function SellMyHouseFastSanDiego() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold mb-6">Ready to Sell Your San Diego Home Fast?</h2>
           <p className="text-xl mb-8">
-            Dr. Janet Duffy has completed 500+ transactions and buys homes in San Diego California and we pay cash
+            Dr. Jan Duffy has completed 500+ transactions and buys homes in San Diego California and we pay cash
             fast. Find out how much money you can get today!
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -610,7 +594,7 @@ export default function SellMyHouseFastSanDiego() {
                 different San Diego neighborhoods and communities.
               </p>
               <p className="text-gray-600 mb-4">
-                When you work with Speedy Cash Home Offers, you benefit from Dr. Janet Duffy's
+                When you work with Speedy Cash Home Offers, you benefit from Dr. Jan Duffy's
                 expertise in both San Diego and Las Vegas markets. This dual-market knowledge
                 allows us to make fair cash offers that reflect true market value while providing
                 the speed and convenience that traditional sales can't match.

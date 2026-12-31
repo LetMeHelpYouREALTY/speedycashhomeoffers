@@ -15,7 +15,7 @@ export const meta: Route.MetaFunction = () => {
       content:
         "fast home cash offers nevada, cash buyers Nevada, sell house fast Nevada, cash offers Nevada, Las Vegas cash buyers, Nevada real estate",
     },
-    { name: "author", content: "Dr. Janet Duffy" },
+    { name: "author", content: "Dr. Jan Duffy" },
     { name: "robots", content: "index, follow" },
     {
       tagName: "link",
